@@ -1509,6 +1509,511 @@
       background: linear-gradient(145deg, rgba(255, 255, 255, 0.72), rgba(241, 245, 249, 0.65)) !important;
     }
 
+  
+    .mirror-map-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 12px;
+      text-align: center;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .mirror-map-table th, .mirror-map-table td {
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 4px 8px;
+    }
+    .mirror-map-table th {
+      background: rgba(56, 189, 248, 0.2);
+      color: #bae6fd;
+      font-weight: 700;
+    }
+    body[data-mode="light"] .mirror-map-table th,
+    body[data-mode="light"] .mirror-map-table td {
+      border-color: rgba(15, 23, 42, 0.15);
+      color: #0f172a;
+    }
+    body[data-mode="light"] .mirror-map-table th {
+      background: rgba(14, 165, 233, 0.18);
+      color: #0369a1;
+    }
+    /* Transparent glass effect so dotted grid shows evenly */
+    .intro-glass, .puzzle-bar, .studio-panel, .history-card, .card.soon, .card.surprise {
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+    }
+    body[data-mode="light"] .topbar,
+    body[data-mode="light"] .intro-glass,
+    body[data-mode="light"] .puzzle-bar,
+    body[data-mode="light"] .studio-panel,
+    body[data-mode="light"] .history-card,
+    body[data-mode="light"] .card.soon,
+    body[data-mode="light"] .card.surprise {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.72), rgba(241, 245, 249, 0.62)) !important;
+    }
+
+  
+    /* === Light Mode Polish: Cards, Play Button, Badges, Settings, Input Modal, Updates === */
+    body[data-mode="light"] .card .sub,
+    body[data-mode="light"] .card p.sub {
+      color: #334155 !important;
+    }
+    body[data-mode="light"] .card h1 {
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .card .badge {
+      background: rgba(15, 23, 42, 0.08) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .card .pin-btn,
+    body[data-mode="light"] .card .info-btn {
+      background: rgba(15, 23, 42, 0.07) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #334155 !important;
+    }
+    body[data-mode="light"] .card .pin-btn.pinned {
+      background: rgba(251, 191, 36, 0.35) !important;
+      border-color: #d97706 !important;
+      color: #92400e !important;
+    }
+    body[data-mode="light"] .card .play {
+      background: linear-gradient(135deg, #0f172a, #334155) !important;
+      color: #ffffff !important;
+      border-color: rgba(15, 23, 42, 0.25) !important;
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.22) !important;
+    }
+    body[data-mode="light"] .card .play::after {
+      opacity: 0.45 !important;
+    }
+    body[data-mode="light"] .diff-badge.easy {
+      background: rgba(16, 185, 129, 0.18) !important;
+      color: #065f46 !important;
+      border-color: rgba(5, 150, 105, 0.45) !important;
+    }
+    body[data-mode="light"] .diff-badge.medium {
+      background: rgba(245, 158, 11, 0.2) !important;
+      color: #92400e !important;
+      border-color: rgba(217, 119, 6, 0.45) !important;
+    }
+    body[data-mode="light"] .diff-badge.tricky {
+      background: rgba(244, 63, 94, 0.16) !important;
+      color: #9f1239 !important;
+      border-color: rgba(225, 29, 72, 0.42) !important;
+    }
+    body[data-mode="light"] .badge-popular {
+      background: rgba(245, 158, 11, 0.22) !important;
+      color: #92400e !important;
+      border-color: rgba(217, 119, 6, 0.45) !important;
+    }
+    body[data-mode="light"] .badge-new {
+      background: rgba(16, 185, 129, 0.18) !important;
+      color: #065f46 !important;
+      border-color: rgba(5, 150, 105, 0.45) !important;
+    }
+    body[data-mode="light"] .upd-badge {
+      background: rgba(16, 185, 129, 0.22) !important;
+      color: #065f46 !important;
+      border: 1px solid rgba(5, 150, 105, 0.45) !important;
+    }
+    body[data-mode="light"] .upd-date-tag {
+      color: #0369a1 !important;
+      font-weight: 800 !important;
+    }
+    body[data-mode="light"] .drawer-tag {
+      color: #0369a1 !important;
+      opacity: 1 !important;
+    }
+    body[data-mode="light"] #colorModeLabel,
+    body[data-mode="light"] #themeLabel,
+    body[data-mode="light"] #fontSizeLabel,
+    body[data-mode="light"] .settings-section-label {
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .rev-tag.sym {
+      background: rgba(16, 185, 129, 0.18) !important;
+      border-color: rgba(5, 150, 105, 0.45) !important;
+      color: #065f46 !important;
+    }
+    body[data-mode="light"] .rev-tag.not-sym {
+      background: rgba(244, 63, 94, 0.16) !important;
+      border-color: rgba(225, 29, 72, 0.42) !important;
+      color: #9f1239 !important;
+    }
+    body[data-mode="light"] .swap-mini-btn {
+      background: rgba(16, 185, 129, 0.18) !important;
+      border-color: rgba(5, 150, 105, 0.45) !important;
+      color: #065f46 !important;
+    }
+    body[data-mode="light"] .paste-mini-btn {
+      background: rgba(14, 165, 233, 0.16) !important;
+      border-color: rgba(2, 132, 199, 0.45) !important;
+      color: #0369a1 !important;
+    }
+    body[data-mode="light"] .input-note {
+      color: #334155 !important;
+    }
+    body[data-mode="light"] .preset-chip {
+      background: rgba(15, 23, 42, 0.08) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .preset-chip.active {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6) !important;
+      color: #ffffff !important;
+    }
+    body[data-mode="light"] .stats-bar {
+      color: #1e293b !important;
+    }
+    body[data-mode="light"] .daily-mystery-banner #dmTitle {
+      color: #92400e !important;
+    }
+    body[data-mode="light"] #dmSolveBtn {
+      background: rgba(245, 158, 11, 0.22) !important;
+      border-color: #d97706 !important;
+      color: #92400e !important;
+    }
+    /* Dotted Grid Behind Cards */
+    body::before {
+      z-index: 0 !important;
+      opacity: 0.28 !important;
+    }
+    body[data-mode="light"]::before {
+      opacity: 0.30 !important;
+    }
+    .shell {
+      position: relative;
+      z-index: 1;
+    }
+
+  
+    /* === Always Frozen Fixed Topbar === */
+    .topbar {
+      position: fixed !important;
+      top: max(10px, env(safe-area-inset-top, 10px)) !important;
+      left: 50% !important;
+      transform: translateX(-50%) !important;
+      width: calc(100% - 28px) !important;
+      max-width: 430px !important;
+      z-index: 60 !important;
+    }
+    @media (min-width: 768px) {
+      .topbar {
+        max-width: 952px !important;
+        top: 16px !important;
+      }
+    }
+    body {
+      padding-top: calc(74px + env(safe-area-inset-top, 0px)) !important;
+    }
+    @media (min-width: 768px) {
+      body {
+        padding-top: 86px !important;
+      }
+    }
+
+  
+    /* === Light Mode Fix v8: Info Pill (.upd-popup-btn) & Coming Soon Card === */
+    body[data-mode="light"] .upd-popup-btn {
+      color: #0369a1 !important;
+      background: rgba(14, 165, 233, 0.14) !important;
+      border-color: rgba(2, 132, 199, 0.45) !important;
+    }
+    body[data-mode="light"] .upd-popup-btn:hover {
+      background: rgba(14, 165, 233, 0.22) !important;
+    }
+    body[data-mode="light"] .card.soon #soonBadge {
+      color: #0369a1 !important;
+    }
+    body[data-mode="light"] .card.soon #soonTitle {
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .card.soon #soonDesc {
+      color: #334155 !important;
+    }
+
+    /* === v9 Updates: Light Mode Contrast Fix & New Features === */
+    .soon-badge { font-size: 13px; color: rgba(255, 255, 255, 0.72); font-weight: 600; }
+    .soon-desc { font-size: 13px; color: rgba(255, 255, 255, 0.65); }
+
+    body.light-theme .stay-tuned,
+    body.light .stay-tuned,
+    html.light-theme body .stay-tuned,
+    html[data-theme="light"] body .stay-tuned,
+    body.light-theme .soon-badge,
+    body.light .soon-badge,
+    html.light-theme body .soon-badge,
+    html[data-theme="light"] body .soon-badge,
+    body.light-theme .soon-desc,
+    body.light .soon-desc,
+    html.light-theme body .soon-desc,
+    html[data-theme="light"] body .soon-desc,
+    body.light-theme .history-mode,
+    body.light .history-mode,
+    body.light-theme .history-text,
+    body.light .history-text,
+    body.light-theme .qc-label,
+    body.light .qc-label,
+    body.light-theme .qc-val,
+    body.light .qc-val {
+      color: #1e293b !important;
+      opacity: 1 !important;
+    }
+    body.light-theme .stay-tuned,
+    body.light .stay-tuned,
+    html.light-theme body .stay-tuned,
+    html[data-theme="light"] body .stay-tuned {
+      color: #334155 !important;
+      font-weight: 500;
+    }
+    body.light-theme .soon-badge,
+    body.light .soon-badge,
+    html.light-theme body .soon-badge,
+    html[data-theme="light"] body .soon-badge {
+      color: #0f172a !important;
+      font-weight: 700;
+    }
+    body.light-theme .soon-desc,
+    body.light .soon-desc,
+    html.light-theme body .soon-desc,
+    html[data-theme="light"] body .soon-desc {
+      color: #334155 !important;
+    }
+
+    /* Quick Compare Card */
+    .qc-card {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    body.light-theme .qc-card,
+    body.light .qc-card,
+    html[data-theme="light"] body .qc-card {
+      background: rgba(255, 255, 255, 0.72);
+      border-color: rgba(15, 23, 42, 0.14);
+    }
+    .qc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+    .qc-title { font-size: 13.5px; font-weight: 700; }
+    .qc-input-row { display: flex; gap: 8px; margin-bottom: 10px; }
+    .qc-input {
+      flex: 1;
+      padding: 8px 11px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(0, 0, 0, 0.2);
+      color: inherit;
+      font-size: 13px;
+      outline: none;
+    }
+    body.light-theme .qc-input,
+    body.light .qc-input,
+    html[data-theme="light"] body .qc-input {
+      background: rgba(255, 255, 255, 0.9);
+      border-color: rgba(15, 23, 42, 0.18);
+      color: #0f172a;
+    }
+    .qc-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .qc-box {
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      cursor: pointer;
+    }
+    body.light-theme .qc-box,
+    body.light .qc-box,
+    html[data-theme="light"] body .qc-box {
+      background: rgba(241, 245, 249, 0.9);
+      border-color: rgba(15, 23, 42, 0.1);
+    }
+    .qc-label { font-size: 10.5px; font-weight: 700; opacity: 0.78; margin-bottom: 2px; }
+    .qc-val { font-size: 12px; font-family: monospace; word-break: break-all; }
+
+    /* History Search & Pin */
+    .history-search-row { margin-bottom: 8px; }
+    .history-search-input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 7px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(0, 0, 0, 0.18);
+      color: inherit;
+      font-size: 12.5px;
+      outline: none;
+    }
+    body.light-theme .history-search-input,
+    body.light .history-search-input,
+    html[data-theme="light"] body .history-search-input {
+      background: rgba(255, 255, 255, 0.9);
+      border-color: rgba(15, 23, 42, 0.16);
+      color: #0f172a;
+    }
+    .history-actions { display: flex; align-items: center; gap: 6px; }
+    .history-pin {
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+      color: inherit;
+      border-radius: 8px;
+      padding: 4px 7px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .history-pin.pinned {
+      background: rgba(250, 204, 21, 0.25);
+      border-color: rgba(250, 204, 21, 0.65);
+      color: #facc15;
+    }
+    body.light-theme .history-pin.pinned,
+    body.light .history-pin.pinned {
+      color: #b45309;
+    }
+
+  </style>
+
+  <style id="magictext-polish-v5">
+    /* Smooth tap & prevent accidental double-tap zoom on controls */
+    button, a, .pill, .chip, .card, input, textarea, select {
+      touch-action: manipulation;
+    }
+    /* Crisp light-mode contrast & glass polish */
+    body.light-theme, body.light, html.light-theme body, html[data-theme="light"] body {
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+        /* === Fixed Light Mode Text Contrast (Images 1, 2, 3) === */
+    body[data-mode="light"] .card .sub,
+    body[data-mode="light"] .card p.sub {
+      color: #334155 !important;
+    }
+    body[data-mode="light"] .card h1 {
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .card .badge {
+      background: rgba(15, 23, 42, 0.08) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .card .pin-btn,
+    body[data-mode="light"] .card .info-btn {
+      background: rgba(15, 23, 42, 0.07) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #334155 !important;
+    }
+    body[data-mode="light"] .card .pin-btn.pinned {
+      background: rgba(251, 191, 36, 0.35) !important;
+      border-color: #d97706 !important;
+      color: #92400e !important;
+    }
+    body[data-mode="light"] .diff-badge.easy {
+      background: rgba(16, 185, 129, 0.18) !important;
+      color: #065f46 !important;
+      border-color: rgba(5, 150, 105, 0.45) !important;
+    }
+    body[data-mode="light"] .diff-badge.medium {
+      background: rgba(245, 158, 11, 0.2) !important;
+      color: #92400e !important;
+      border-color: rgba(217, 119, 6, 0.45) !important;
+    }
+    body[data-mode="light"] .diff-badge.tricky {
+      background: rgba(244, 63, 94, 0.16) !important;
+      color: #9f1239 !important;
+      border-color: rgba(225, 29, 72, 0.42) !important;
+    }
+    body[data-mode="light"] .badge-popular {
+      background: rgba(245, 158, 11, 0.22) !important;
+      color: #92400e !important;
+      border-color: rgba(217, 119, 6, 0.45) !important;
+    }
+    body[data-mode="light"] .badge-new {
+      background: rgba(16, 185, 129, 0.18) !important;
+      color: #065f46 !important;
+      border-color: rgba(5, 150, 105, 0.45) !important;
+    }
+
+    /* Image 2: Settings Modal & Drawer tags */
+    body[data-mode="light"] .drawer-tag {
+      color: #0369a1 !important;
+      opacity: 1 !important;
+    }
+    body[data-mode="light"] #colorModeLabel,
+    body[data-mode="light"] #themeLabel,
+    body[data-mode="light"] #fontSizeLabel,
+    body[data-mode="light"] .settings-section-label {
+      color: #0f172a !important;
+    }
+
+    /* Image 3: Input Modal (Reversible tag, Swap, Paste, Input Note) */
+    body[data-mode="light"] .rev-tag.sym {
+      background: rgba(16, 185, 129, 0.18) !important;
+      border-color: rgba(5, 150, 105, 0.45) !important;
+      color: #065f46 !important;
+    }
+    body[data-mode="light"] .rev-tag.not-sym {
+      background: rgba(244, 63, 94, 0.16) !important;
+      border-color: rgba(225, 29, 72, 0.42) !important;
+      color: #9f1239 !important;
+    }
+    body[data-mode="light"] .swap-mini-btn {
+      background: rgba(16, 185, 129, 0.18) !important;
+      border-color: rgba(5, 150, 105, 0.45) !important;
+      color: #065f46 !important;
+    }
+    body[data-mode="light"] .paste-mini-btn {
+      background: rgba(14, 165, 233, 0.16) !important;
+      border-color: rgba(2, 132, 199, 0.45) !important;
+      color: #0369a1 !important;
+    }
+    body[data-mode="light"] .input-note {
+      color: #334155 !important;
+    }
+    body[data-mode="light"] .preset-chip {
+      background: rgba(15, 23, 42, 0.08) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .preset-chip.active {
+      background: linear-gradient(135deg, #ec4899, #8b5cf6) !important;
+      color: #ffffff !important;
+    }
+    body[data-mode="light"] .stats-bar {
+      color: #1e293b !important;
+    }
+    body[data-mode="light"] .daily-mystery-banner #dmTitle {
+      color: #92400e !important;
+    }
+    body[data-mode="light"] #dmSolveBtn {
+      background: rgba(245, 158, 11, 0.22) !important;
+      border-color: #d97706 !important;
+      color: #92400e !important;
+    }
+
+    /* === Dotted Grid Background Behind Cards (Images 4, 5 matching Image 6) === */
+    body::before {
+      z-index: 0 !important;
+      opacity: 0.28 !important;
+    }
+    body[data-mode="light"]::before {
+      opacity: 0.30 !important;
+    }
+    .shell {
+      position: relative;
+      z-index: 1;
+    }
   </style>
 </head>
 <body>
@@ -2062,7 +2567,26 @@
           <span id="historyTitle">🕒 সাম্প্রতিক কনভার্সন (লোকাল)</span>
           <button type="button" class="history-clear" id="historyClearBtn">মুছে ফেলুন</button>
         </div>
+        <div class="history-search-row">
+          <input type="text" id="historySearchInput" class="history-search-input" placeholder="🔍 হিস্ট্রিতে খুঁজুন..." />
+        </div>
         <div class="history-list" id="historyList"></div>
+      </div>
+
+      <div class="qc-card" id="quickCompareCard">
+        <div class="qc-head">
+          <span class="qc-title" id="qcTitle">⚡ সাইফার কুইক-কম্পেয়ার</span>
+          <button type="button" class="history-clear" id="qcRunBtn">তুলনা করুন</button>
+        </div>
+        <div class="qc-input-row">
+          <input type="text" id="qcInput" class="qc-input" placeholder="যেকোনো শব্দ লিখুন (যেমন: HELLO)..." />
+        </div>
+        <div class="qc-grid">
+          <div class="qc-box" data-qc-copy="qcAtbash"><div class="qc-label">Atbash</div><div class="qc-val" id="qcAtbash">—</div></div>
+          <div class="qc-box" data-qc-copy="qcRot13"><div class="qc-label">ROT13</div><div class="qc-val" id="qcRot13">—</div></div>
+          <div class="qc-box" data-qc-copy="qcMorse"><div class="qc-label">Morse</div><div class="qc-val" id="qcMorse">—</div></div>
+          <div class="qc-box" data-qc-copy="qcBase64"><div class="qc-label">Base64</div><div class="qc-val" id="qcBase64">—</div></div>
+        </div>
       </div>
     </section>
 
@@ -2087,9 +2611,9 @@
 
     <div class="desktop-split">
       <div class="card soon">
-        <div style="font-size:13px; color:rgba(255,255,255,0.65); font-weight:600;" id="soonBadge">✨ শীঘ্রই আসছে</div>
+        <div class="soon-badge" id="soonBadge">✨ শীঘ্রই আসছে</div>
         <div style="font-size:17px; font-weight:600;" id="soonTitle">আরও মজার কী-বোর্ড টুলস</div>
-        <div style="font-size:13px; color:rgba(255,255,255,0.55);" id="soonDesc">সামনে আরও নতুন সিক্রেট কোড ও মজার ফিচার আসছে</div>
+        <div class="soon-desc" id="soonDesc">সামনে আরও নতুন সিক্রেট কোড ও মজার ফিচার আসছে</div>
         <div class="stay-tuned" id="soonStay">সঙ্গেই থাকুন...</div>
       </div>
 
@@ -2171,7 +2695,6 @@
         <span id="inputStatsBar">অক্ষর: 0 | শব্দ: 0 | স্পেস: 0</span>
         <div style="display:flex;gap:6px;align-items:center;">
           <button type="button" class="swap-mini-btn hidden" id="swapIoBtn">⇄ Swap</button>
-          <button type="button" class="paste-mini-btn voice-btn-inline" id="micBtn" title="Voice Input">🎤</button>
           <button type="button" class="paste-mini-btn" id="quickPasteBtn">📋 Paste</button>
         </div>
       </div>
@@ -2244,6 +2767,7 @@
       <div class="row">
         <button class="btn secondary" id="resBackBtn" type="button">← ব্যাক</button>
         <button class="btn secondary" id="closeBtn" type="button">বন্ধ করুন</button>
+        <button class="btn secondary" id="shareCardBtn" type="button">🖼️ কার্ড PNG</button>
         <button class="btn primary" id="copyBtn" type="button">Copy</button>
       </div>
     </div>
@@ -3488,6 +4012,14 @@
       localStorage.setItem(HISTORY_KEY, JSON.stringify(list.slice(0, 5)));
       renderHistory();
     }
+    function toggleHistoryPin(idx) {
+      const list = getHistory();
+      if (!list[idx]) return;
+      list[idx].pinned = !list[idx].pinned;
+      list.sort((a, b) => (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0));
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(list));
+      renderHistory();
+    }
     function renderHistory() {
       const sec = $("historySection"), listEl = $("historyList");
       if (!sec || !listEl) return;
@@ -3495,15 +4027,25 @@
       const show = currentView === "magic" && showHistoryEnabled && items.length > 0;
       sec.classList.toggle("hidden", !show);
       if (!show) return;
-      listEl.innerHTML = items.map((item) => `
+      const q = ($("historySearchInput")?.value || "").trim().toLowerCase();
+      const indexed = items.map((item, idx) => ({ item, idx }))
+        .filter(({ item }) => !q || (item.text || "").toLowerCase().includes(q) || (item.mode || "").toLowerCase().includes(q))
+        .sort((a, b) => (b.item.pinned ? 1 : 0) - (a.item.pinned ? 1 : 0));
+      listEl.innerHTML = indexed.map(({ item, idx }) => `
         <div class="history-item">
           <div class="history-meta">
-            <div class="history-mode">${i18n[lang].modeTitles[item.mode] || item.mode}</div>
+            <div class="history-mode">${item.pinned ? "📌 " : ""}${i18n[lang].modeTitles[item.mode] || item.mode}</div>
             <div class="history-text">${item.text.replace(/</g, "&lt;")}</div>
           </div>
-          <button type="button" class="history-copy" data-hcopy="${item.text.replace(/"/g, "&quot;")}">${lang === "bn" ? "কপি" : "Copy"}</button>
+          <div class="history-actions">
+            <button type="button" class="history-pin ${item.pinned ? "pinned" : ""}" data-hpin="${idx}" title="Pin/Favorite">${item.pinned ? "★" : "☆"}</button>
+            <button type="button" class="history-copy" data-hcopy="${item.text.replace(/"/g, "&quot;")}">${lang === "bn" ? "কপি" : "Copy"}</button>
+          </div>
         </div>
-      `).join("");
+      `).join("") || `<div style="font-size:12px; opacity:0.7; padding:6px;">${lang === "bn" ? "কোনো ফলাফল পাওয়া যায়নি" : "No matches found"}</div>`;
+      listEl.querySelectorAll("[data-hpin]").forEach((btn) => {
+        btn.onclick = () => toggleHistoryPin(Number(btn.getAttribute("data-hpin")));
+      });
       listEl.querySelectorAll("[data-hcopy]").forEach((btn) => {
         btn.onclick = async () => {
           try { await navigator.clipboard.writeText(btn.dataset.hcopy); showCopyToast(i18n[lang].copied); } catch (_) {}
@@ -3514,6 +4056,292 @@
 
     const fullUpdatesTimeline = [
       {
+        id: "anagram-guide-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Anagram",
+        isLatest: false,
+        dot: "dot-pink",
+        badge: "WORDPLAY",
+        infoKey: "reverse",
+        mappingGuide: {
+          en: "Origin & Evolution: Anagrams date back to ancient Greece—famously used by poets like Lycophron in the 3rd century BC—and gained huge popularity in medieval Europe for hiding names, riddles, and prophecies. Even scientists like Galileo Galilei used anagrams to claim discoveries before publishing full proofs. Today, anagrams remain a staple of crossword puzzles, word games, and clever brand naming.",
+          bn: "আবিষ্কার ও চলমান: অ্যানাগ্রাম (Anagram)-এর ইতিহাস প্রাচীন গ্রিসে খ্রিষ্টপূর্ব ৩য় শতক পর্যন্ত বিস্তৃত; কবি ও পণ্ডিতরা নাম, ধাঁধা ও ভবিষ্যদ্বাণী লুকাতে বর্ণ এদিক-ওদিক করে নতুন শব্দ তৈরি করতেন। গ্যালিলিও গ্যালিলির মতো বিজ্ঞানীরাও নিজের আবিষ্কারের দাবি গোপন রাখতে অ্যানাগ্রাম ব্যবহার করতেন। বর্তমানে ক্রসওয়ার্ড, ওয়ার্ড গেম ও সৃজনশীল ব্র্যান্ডিংয়ে এটি দারুণ জনপ্রিয়।"
+        },
+        en: { title: "Anagram Explorer", desc: "Rearranging the exact same letters to form new meaningful words or phrases.", guide: "Use every original letter exactly once to discover hidden words." },
+        bn: { title: "অ্যানাগ্রাম (Anagram)", desc: "একই বর্ণগুলো পুনর্বিন্যাস করে নতুন অর্থবোধক শব্দ বা বাক্যাংশ তৈরি করা।", guide: "মূল শব্দের প্রতিটি বর্ণ একবার করে ব্যবহার করে নতুন শব্দ খুঁজে বের করুন।" }
+      },
+      {
+        id: "palindrome-guide-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Palindrome",
+        isLatest: true,
+        dot: "dot-pink",
+        badge: "WORDPLAY",
+        infoKey: "reverse",
+        mappingGuide: {
+          en: "Origin & Evolution: The word palindrome comes from Greek roots meaning 'running back again.' One of the earliest famous examples is the Latin Sator Square discovered in Pompeii (79 AD). Today, palindromes appear in literature, DNA sequence biology, computer science algorithms, and playful names like MADAM or LEVEL.",
+          bn: "আবিষ্কার ও চলমান: প্যালিন্ড্রোম (Palindrome) শব্দটি এসেছে গ্রিক ভাষা থেকে, যার অর্থ 'আবার পেছনে ফিরে চলা'। পম্পেই নগরীতে (৭৯ খ্রিষ্টাব্দ) পাওয়া বিখ্যাত লাতিন 'স্যাটর স্কয়ার' এর অন্যতম প্রাচীন উদাহরণ। বর্তমানে সাহিত্য, ডিএনএ সিকোয়েন্স বিশ্লেষণ, প্রোগ্রামিং ও মজার শব্দখেলায় (যেমন: MADAM, LEVEL) এটি ব্যাপকভাবে ব্যবহৃত হয়।"
+        },
+        en: { title: "Palindrome Explorer", desc: "Words, numbers, or phrases that read identically forward and backward.", guide: "Ignore spaces and punctuation when checking full-sentence palindromes." },
+        bn: { title: "প্যালিন্ড্রোম (Palindrome)", desc: "যে শব্দ, সংখ্যা বা বাক্য সামনে ও পেছনে দুই দিক থেকেই একইভাবে পড়া যায়।", guide: "বাক্যের ক্ষেত্রে স্পেস ও যতিচিহ্ন বাদ দিয়ে দুই দিক থেকে মিলিয়ে দেখুন।" }
+      },
+      {
+        id: "rot13-2026-12-26",
+        date: "26 Dec 2026",
+        category: "ROT13",
+        isLatest: false,
+        dot: "dot-cyan",
+        badge: "24 TOOLS",
+        infoKey: "rot13",
+        mappingGuide: {
+          en: "Origin & Evolution: ROT13 is a modern special case of the ancient Caesar cipher (used by Julius Caesar in the 1st century BC). It rose to prominence in the early 1980s on Usenet newsgroups as a quick, symmetrical way to hide movie spoilers, punchlines, and puzzle answers.",
+          bn: "আবিষ্কার ও চলমান: ROT13 হলো প্রাচীন রোমান সম্রাট জুলিয়াস সিজারের ব্যবহৃত 'সিজার সাইফার'-এর আধুনিক রূপ। ১৯৮০-এর দশকে ইন্টারনেটের ইউজনেট (Usenet) ফোরামে সিনেমার স্পয়লার, জোকস ও ধাঁধার উত্তর সাময়িকভাবে লুকানোর জন্য এটি জনপ্রিয় হয়ে ওঠে।"
+        },
+        en: { title: "ROT13 Cipher", desc: "Rotates every English letter 13 places forward in the 26-letter alphabet.", guide: "Apply ROT13 a second time to restore the original text." },
+        bn: { title: "ROT13 সাইফার", desc: "ইংরেজি ২৬টি বর্ণের প্রতিটি অক্ষরকে ১৩ ধাপ সামনে সরিয়ে এনকোড করে।", guide: "একই লেখা আবার ROT13 করলে মূল লেখা ফিরে আসে।" }
+      },
+      {
+        id: "leetspeak-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Leetspeak",
+        isLatest: false,
+        dot: "dot-amber",
+        badge: "24 TOOLS",
+        infoKey: "leet",
+        mappingGuide: {
+          en: "Origin & Evolution: Leetspeak (1337) originated on 1980s bulletin board systems (BBS) and early hacker communities as a creative way to bypass text filters and signal insider status. Replacing letters with lookalike digits and symbols quickly became a cornerstone of gaming and internet culture.",
+          bn: "আবিষ্কার ও চলমান: ১৯৮০-এর দশকে আর্লি ইন্টারনেট বুলেটিন বোর্ড (BBS) ও হ্যাকার কমিউনিটিতে টেক্সট ফিল্টার এড়াতে এবং নিজস্ব ভাষা তৈরি করতে Leetspeak (1337)-এর জন্ম হয়। বর্ণের বদলে দেখতে একই রকম সংখ্যা ও চিহ্ন বসানোর এই স্টাইল আজও গেমিং ও ইন্টারনেট কালচারে জনপ্রিয়।"
+        },
+        en: { title: "Leetspeak (1337)", desc: "Transforms standard letters into visually similar numbers and symbols.", guide: "Great for gamer tags, playful aliases, and retro web text." },
+        bn: { title: "Leetspeak (1337)", desc: "সাধারণ অক্ষরগুলোকে দেখতে একই রকম সংখ্যা ও চিহ্নে রূপান্তর করে।", guide: "গেমিং নাম, মজার পোস্ট বা রেট্রো টেক্সট বানাতে এটি চমৎকার।" }
+      },
+      {
+        id: "nato-phonetic-2026-12-26",
+        date: "26 Dec 2026",
+        category: "NATO Phonetic",
+        isLatest: false,
+        dot: "dot-cyan",
+        badge: "24 TOOLS",
+        infoKey: "nato",
+        mappingGuide: {
+          en: "Origin & Evolution: Adopted internationally in the 1950s by ICAO and NATO, the phonetic alphabet (Alfa, Bravo, Charlie...) was engineered to prevent mishearing letters over noisy radio channels. It remains mandatory in global aviation, maritime navigation, and emergency communications.",
+          bn: "আবিষ্কার ও চলমান: ১৯৫০-এর দশকে ন্যাটো (NATO) ও আন্তর্জাতিক বিমান সংস্থা (ICAO) রেডিও যোগাযোগে অক্ষর নিয়ে বিভ্রান্তি দূর করতে এই ফোনেটিক বর্ণমালা (Alfa, Bravo, Charlie...) চালু করে। বিমান চলাচল, নৌযান ও জরুরি যোগাযোগে এটি আজও অপরিহার্য।"
+        },
+        en: { title: "NATO Phonetic Alphabet", desc: "Spells out letters using internationally standardized radio code words.", guide: "Ideal for spelling names, serial codes, or clear voice relay." },
+        bn: { title: "NATO ফোনেটিক অ্যালফাবেট", desc: "প্রতিটি বর্ণকে আন্তর্জাতিকভাবে স্বীকৃত রেডিও কোড শব্দে প্রকাশ করে।", guide: "ফোন বা রেডিওতে নাম, কোড বা ঠিকানা নির্ভুলভাবে বোঝাতে কাজে লাগে।" }
+      },
+      {
+        id: "base64-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Base64",
+        isLatest: false,
+        dot: "dot-violet",
+        badge: "24 TOOLS",
+        infoKey: "base64",
+        mappingGuide: {
+          en: "Origin & Evolution: Standardized in the early 1990s for MIME email attachments, Base64 converts binary data into 64 safe ASCII text characters so files and messages can travel reliably across text-only networks. Today, it powers web data URLs, API tokens, and embedded assets worldwide.",
+          bn: "আবিষ্কার ও চলমান: ১৯৯০-এর দশকের শুরুতে ইমেইলে ফাইল অ্যাটাচমেন্ট পাঠানোর জন্য Base64 স্ট্যান্ডার্ড তৈরি করা হয়। এটি যেকোনো বাইনারি ডেটাকে নিরাপদ ৬৪টি টেক্সট অক্ষরে রূপান্তর করে। বর্তমানে ওয়েব ডেভেলপমেন্ট, এপিআই (API) ও ডেটা ট্রান্সফারে এটি বিশ্বজুড়ে ব্যবহৃত হচ্ছে।"
+        },
+        en: { title: "Base64 Encoder / Decoder", desc: "Encodes plain text into safe ASCII Base64 strings and decodes them back.", guide: "Note: Base64 is for safe encoding, not strong encryption." },
+        bn: { title: "Base64 এনকোডার / ডিকোডার", desc: "সাধারণ লেখাকে নিরাপদ Base64 স্ট্রিংয়ে রূপান্তর ও পুনরুদ্ধার করে।", guide: "মনে রাখবেন, Base64 হলো এনকোডিং পদ্ধতি—এটি পাসওয়ার্ড সুরক্ষার এনক্রিপশন নয়।" }
+      },
+      {
+        id: "word-scramble-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Word Scramble",
+        isLatest: false,
+        dot: "dot-pink",
+        badge: "24 TOOLS",
+        infoKey: "scramble",
+        mappingGuide: {
+          en: "Origin & Evolution: Rooted in centuries-old parlor word games and educational spelling drills, Word Scramble shuffles internal letters while keeping words playful and recognizable. Research popularized in the 2000s highlighted how the human brain can often read scrambled words effortlessly using context.",
+          bn: "আবিষ্কার ও চলমান: বহু শতাব্দী ধরে চলে আসা ওয়ার্ড পাজল ও বানান চর্চার খেলা থেকেই Word Scramble-এর উৎপত্তি। ২০০০-এর দশকে ইন্টারনেটে এটি ব্যাপক জনপ্রিয় হয়, যেখানে দেখানো হয় যে শব্দের ভেতরের অক্ষর এলোমেলো থাকলেও মানুষের মস্তিষ্ক অনেক সময় তা সহজেই পড়ে ফেলতে পারে।"
+        },
+        en: { title: "Word Scramble", desc: "Randomly shuffles characters inside each word to create quick brain teasers.", guide: "Challenge friends to unscramble the message in record time." },
+        bn: { title: "ওয়ার্ড স্ক্র্যাম্বল (Word Scramble)", desc: "প্রতিটি শব্দের অক্ষরগুলো এলোমেলো করে মজার ধাঁধা তৈরি করে।", guide: "বন্ধুদের দ্রুত আসল শব্দ খুঁজে বের করার চ্যালেঞ্জ দিতে পারেন।" }
+      },
+      {
+        id: "zalgo-glitch-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Zalgo Glitch",
+        isLatest: false,
+        dot: "dot-violet",
+        badge: "24 TOOLS",
+        infoKey: "zalgo",
+        mappingGuide: {
+          en: "Origin & Evolution: Born in late-2000s internet meme culture, Zalgo text stacks Unicode combining diacritical marks above and below normal characters to create an eerie 'corrupted' look. It showcases the unexpected creative potential of modern Unicode typography.",
+          bn: "আবিষ্কার ও চলমান: ২০০০-এর দশকের শেষের দিকে ইন্টারনেট মিম কালচার থেকে Zalgo বা গ্লিচ টেক্সটের জন্ম। এটি ইউনিকোডের 'কম্বাইনিং মার্কস' ব্যবহার করে সাধারণ অক্ষরের ওপরে ও নিচে অসংখ্য চিহ্ন জুড়ে দেয়, যা আজও ডিজাইন ও মজার পোস্টে ব্যবহৃত হয়।"
+        },
+        en: { title: "Zalgo Glitch Text", desc: "Layers Unicode diacritical marks to produce dramatic, glitchy text art.", guide: "Copy-paste directly into chats or bios for a striking corrupted effect." },
+        bn: { title: "জালগো গ্লিচ টেক্সট", desc: "ইউনিকোড চিহ্নের স্তর যোগ করে অদ্ভুত ও নজরকাড়া গ্লিচ টেক্সট তৈরি করে।", guide: "সোশ্যাল মিডিয়া বা চ্যাটে ভিন্নধর্মী লুক দিতে কপি করে পেস্ট করুন।" }
+      },
+      {
+        id: "braille-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Braille",
+        isLatest: false,
+        dot: "dot-amber",
+        badge: "24 TOOLS",
+        infoKey: "braille",
+        mappingGuide: {
+          en: "Origin & Evolution: Invented in 1824 by Louis Braille—a blind French teenager inspired by military 'night writing'—the 6-dot tactile system transformed global literacy and independence for blind and visually impaired readers. Today, Unicode Braille patterns extend it seamlessly to digital screens and displays.",
+          bn: "আবিষ্কার ও চলমান: ১৮২৪ সালে দৃষ্টিপ্রতিবন্ধী ফরাসি কিশোর লুই ব্রেইল সামরিক 'নাইট রাইটিং' থেকে অনুপ্রাণিত হয়ে ৬-ডটের ব্রেইল পদ্ধতি আবিষ্কার করেন। এটি বিশ্বজুড়ে দৃষ্টিপ্রতিবন্ধীদের শিক্ষার বিপ্লব ঘটিয়েছে। বর্তমানে ইউনিকোড ব্রেইল ডিজিটাল স্ক্রিনেও এই পদ্ধতিকে ছড়িয়ে দিয়েছে।"
+        },
+        en: { title: "Braille Unicode Converter", desc: "Converts Latin text into tactile-style Unicode Braille dot patterns.", guide: "Great for learning Braille dot grids and accessible visual education." },
+        bn: { title: "ব্রেইল (Braille) কনভার্টার", desc: "সাধারণ লেখাকে ইউনিকোড ব্রেইল ডট প্যাটার্নে রূপান্তর করে।", guide: "ব্রেইল ডট বিন্যাস শেখা এবং শিক্ষামূলক কাজে এটি দারুণ সহায়ক।" }
+      },
+      {
+        id: "vigenere-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Vigenère Cipher",
+        isLatest: false,
+        dot: "dot-cyan",
+        badge: "24 TOOLS",
+        infoKey: "vigenere",
+        mappingGuide: {
+          en: "Origin & Evolution: First described by Giovan Battista Bellaso in 1553 and later misattributed to Blaise de Vigenère, this polyalphabetic cipher resisted breaking for over three centuries—earning the nickname 'le chiffre indéchiffrable' (the indecipherable cipher). It paved the way for modern key-based cryptography.",
+          bn: "আবিষ্কার ও চলমান: ১৫৫৩ সালে জিওভান বাতিস্তা বেলাসো এটি প্রথম বর্ণনা করেন, যা পরে ব্লেইজ ডি ভিজেনেরের নামে পরিচিত হয়। প্রায় ৩০০ বছর এটি অজেয় থাকায় একে 'অভেদ্য সাইফার' বলা হতো। আধুনিক কী-ভিত্তিক এনক্রিপশনের ভিত্তি গড়ে দিয়েছিল এই পদ্ধতি।"
+        },
+        en: { title: "Vigenère Cipher", desc: "Uses a secret repeating keyword to apply multiple shifting alphabets.", guide: "Share the same keyword with your friend so they can decrypt your message." },
+        bn: { title: "ভিজেনেরে (Vigenère) সাইফার", desc: "একটি গোপন কী-ওয়ার্ড ব্যবহার করে একাধিক সিজার শিফটের মাধ্যমে লেখা লুকায়।", guide: "বন্ধুকে মেসেজ পড়তে হলে একই কী-ওয়ার্ড ব্যবহার করতে বলুন।" }
+      },
+      {
+        id: "invisible-stego-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Invisible Stego",
+        isLatest: false,
+        dot: "dot-violet",
+        badge: "24 TOOLS",
+        infoKey: "invisible",
+        mappingGuide: {
+          en: "Origin & Evolution: Modern digital steganography builds on ancient traditions of hiding messages in plain sight. Using zero-width Unicode characters (which take up no visible space on screen), invisible text embedding allows secret payloads to ride silently inside completely ordinary messages.",
+          bn: "আবিষ্কার ও চলমান: প্রাচীনকাল থেকে প্রকাশ্যেই গোপন বার্তা লুকানোর কৌশলকে স্ট্রেগানোগ্রাফি বলা হয়। আধুনিক যুগে 'জিরো-উইডথ' ইউনিকোড ক্যারেক্টার ব্যবহার করে সম্পূর্ণ সাধারণ লেখার ভেতর অদৃশ্য গোপন মেসেজ লুকিয়ে রাখা যায়।"
+        },
+        en: { title: "Invisible Zero-Width Stego", desc: "Hides secret messages inside normal-looking text using invisible Unicode.", guide: "Paste the carrier message into Decode mode to reveal what is hidden." },
+        bn: { title: "ইনভিজিবল (অদৃশ্য) স্টেগো", desc: "অদৃশ্য ইউনিকোড অক্ষরের সাহায্যে সাধারণ লেখার ভেতর গোপন বার্তা লুকায়।", guide: "বার্তাটি ডিকোড মোডে পেস্ট করলেই ভেতরের গোপন লেখা দেখা যাবে।" }
+      },
+      {
+        id: "pigpen-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Pigpen Cipher",
+        isLatest: false,
+        dot: "dot-amber",
+        badge: "24 TOOLS",
+        infoKey: "pigpen",
+        mappingGuide: {
+          en: "Origin & Evolution: Tracing back to 18th-century Freemason guilds and also used by soldiers during the American Civil War, the Pigpen (Masonic) cipher swaps letters for geometric grid and X fragments. Its visual simplicity makes it one of the most iconic symbol ciphers in history.",
+          bn: "আবিষ্কার ও চলমান: ১৮ শতকের ফ্রিম্যাসন সম্প্রদায় ও আমেরিকার গৃহযুদ্ধে সৈন্যদের ব্যবহৃত Pigpen সাইফারটি বর্ণগুলোকে জ্যামিতিক গ্রিড ও চিহ্নে রূপান্তর করে। দেখতে সহজ ও আকর্ষণীয় হওয়ায় এটি ইতিহাসের অন্যতম জনপ্রিয় প্রতীকী সাইফার।"
+        },
+        en: { title: "Pigpen Cipher", desc: "Replaces alphabet letters with iconic geometric grid and X-shaped symbols.", guide: "Learn the tic-tac-toe and X grids to read Pigpen notes by hand." },
+        bn: { title: "পিগপেন (Pigpen) সাইফার", desc: "ইংরেজি অক্ষরগুলোকে জ্যামিতিক গ্রিড ও ক্রস চিহ্নে রূপান্তর করে।", guide: "দুটি গ্রিড ও দুটি X-এর নকশা মনে রাখলেই হাতে লিখেও পড়া সম্ভব।" }
+      },
+      {
+        id: "ascii-banner-2026-12-26",
+        date: "26 Dec 2026",
+        category: "ASCII Banner",
+        isLatest: false,
+        dot: "dot-pink",
+        badge: "24 TOOLS",
+        infoKey: "ascii",
+        mappingGuide: {
+          en: "Origin & Evolution: Standardizing the 128-character ASCII set in 1963 enabled early computers and printers to draw pictures and giant block letters using only text characters. popularized in 1980s BBS banners and 1990s code headers, ASCII art remains a beloved retro-computing tradition.",
+          bn: "আবিষ্কার ও চলমান: ১৯৬৩ সালে ASCII স্ট্যান্ডার্ড চালুর পর প্রোগ্রামাররা শুধু সাধারণ অক্ষর ও চিহ্ন দিয়ে বড় ব্যানার ও ছবি আঁকতে শুরু করেন। ১৯৮০-এর দশকের BBS ফোরাম থেকে শুরু করে আজও কোড হেডার ও রেট্রো ডিজাইনে ASCII ব্যানার সমান জনপ্রিয়।"
+        },
+        en: { title: "ASCII Banner Art", desc: "Generates bold retro block-letter banners built purely from text characters.", guide: "Best viewed in monospace fonts or shared on desktop chat screens." },
+        bn: { title: "ASCII ব্যানার আর্ট", desc: "সাধারণ টেক্সট অক্ষর দিয়ে বড় ও রেট্রো ব্লক-লেটার ব্যানার তৈরি করে।", guide: "মনোস্পেস ফন্টে বা ডেস্কটপ চ্যাটে এটি সবচেয়ে সুন্দর দেখায়।" }
+      },
+      {
+        id: "secret-vault-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Secret Vault",
+        isLatest: false,
+        dot: "dot-cyan",
+        badge: "24 TOOLS",
+        infoKey: "vault",
+        mappingGuide: {
+          en: "Origin & Evolution: Established by NIST in 2001 as the successor to DES, AES-256 (Advanced Encryption Standard) is the gold standard of modern symmetric cryptography. Used by banks, governments, and encrypted messaging apps worldwide, it keeps private notes locked securely behind a passphrase.",
+          bn: "আবিষ্কার ও চলমান: ২০০১ সালে মার্কিন সংস্থা NIST কর্তৃক স্বীকৃত AES-256 হলো আধুনিক যুগের সবচেয়ে শক্তিশালী এনক্রিপশন স্ট্যান্ডার্ড। ব্যাংক, সরকার ও নিরাপদ মেসেজিং অ্যাপে এটি ব্যবহৃত হয়, যা পাসওয়ার্ড ছাড়া খোলা প্রায় অসম্ভব।"
+        },
+        en: { title: "Secret Vault (AES-256)", desc: "Encrypts private messages locally in your browser with a custom password.", guide: "Keep your password safe—without it, AES-256 data cannot be recovered." },
+        bn: { title: "সিক্রেট ভল্ট (AES-256)", desc: "আপনার ব্রাউজারেই কাস্টম পাসওয়ার্ড দিয়ে ব্যক্তিগত বার্তা নিরাপদে এনক্রিপ্ট করে।", guide: "পাসওয়ার্ডটি নিরাপদে রাখুন—পাসওয়ার্ড ছাড়া এই ডেটা পুনরুদ্ধার সম্ভব নয়।" }
+      },
+      {
+        id: "v9-compare-card-history-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Quick-Compare • PNG Card • History",
+        isLatest: true,
+        dot: "dot-emerald",
+        badge: "26 DEC 2026 • NEW",
+        infoKey: "v9",
+        mappingGuide: {
+          en: "Latest Upgrade: Full light-mode contrast polish, 1-click Cipher Quick-Compare (Atbash, ROT13, Morse, Base64), offline glassmorphism PNG Share Card generator, and History Search + Pin/Favorites.",
+          bn: "সর্বশেষ আপডেট: লাইট মোডে অস্পষ্ট টেক্সটের কনট্রাস্ট ফিক্স, এক ক্লিকে সাইফার কুইক-কম্পেয়ার (Atbash, ROT13, Morse, Base64), অফলাইন গ্লাসমরফিজম PNG শেয়ার কার্ড এবং হিস্ট্রি সার্চ ও পিন/ফেভারিট সুবিধা।"
+        },
+        en: { title: "Quick-Compare, PNG Card & History Search", desc: "Added side-by-side cipher preview, offline PNG share card export, history search/pinning, and light-mode contrast fixes.", guide: "Use the Quick-Compare box below history or tap 'Card PNG' in the result popup." },
+        bn: { title: "কুইক-কম্পেয়ার, PNG কার্ড ও হিস্ট্রি সার্চ", desc: "সাইড-বাই-সাইড সাইফার প্রিভিউ, অফলাইন PNG শেয়ার কার্ড, হিস্ট্রি সার্চ ও পিন এবং লাইট মোড কনট্রাস্ট ফিক্স যুক্ত হয়েছে।", guide: "হিস্ট্রির নিচে কুইক-কম্পেয়ার বক্স এবং রেজাল্ট পপআপে 'কার্ড PNG' বাটন ব্যবহার করুন।" }
+      },
+      {
+        id: "image-stego-2026-12-26",
+        date: "26 Dec 2026",
+        category: "Image Stego",
+        isLatest: false,
+        dot: "dot-violet",
+        badge: "24 TOOLS",
+        infoKey: "stego",
+        mappingGuide: {
+          en: "Origin & Evolution: Combining ancient steganography with digital imaging, modern LSB (Least Significant Bit) image steganography adjusts microscopic pixel color values to hide entire text messages inside a PNG image—imperceptible to the naked eye yet perfectly readable by a decoder.",
+          bn: "আবিষ্কার ও চলমান: প্রাচীন স্টেগানোগ্রাফি কৌশলের সাথে ডিজিটাল ইমেজিংয়ের মেলবন্ধনে তৈরি হয়েছে LSB ইমেজ স্টেগানোগ্রাফি। এটি PNG ছবির পিক্সেলের সূক্ষ্ম রঙের মান সামান্য পরিবর্তন করে গোপন মেসেজ লুকিয়ে রাখে, যা খালি চোখে একদমই বোঝা যায় না।"
+        },
+        en: { title: "Image Steganography", desc: "Embeds secret text discreetly inside PNG image pixels and extracts it back.", guide: "Always share the encoded image as an uncompressed PNG file." },
+        bn: { title: "ইমেজ স্টেগানোগ্রাফি", desc: "PNG ছবির পিক্সেলের ভেতর গোপনে টেক্সট লুকিয়ে রাখে এবং পরে বের করে আনে।", guide: "মেসেজটি অক্ষত রাখতে ছবিটি কম্প্রেস না করে PNG ফরম্যাটে শেয়ার করুন।" }
+      },
+      {
+        id: "number-to-roman-2026-12-25",
+        date: "25 Dec 2026",
+        category: "Number to Roman",
+        isLatest: false,
+        dot: "dot-violet",
+        badge: "25 DEC 2026",
+        infoKey: "numroman",
+        mappingGuide: {
+          en: "Origin & Evolution: Roman numerals originated in ancient Rome around the 8th–9th century BC, evolving from tally marks notched on wooden sticks and Etruscan symbols. Using seven core letters (I=1, V=5, X=10, L=50, C=100, D=500, M=1000), it served as Europe’s dominant numbering system for over a millennium. Even today, it continues to be widely used on clock faces, book chapters, movie sequels, monarch titles, and monumental architecture.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: খ্রিষ্টপূর্ব ৮ম–৯ম শতাব্দীতে প্রাচীন রোমে এই সংখ্যা পদ্ধতির জন্ম হয়। শুরুতে কাঠের লাঠিতে দাগ কেটে হিসাব রাখার (tally marks) এবং ইট্রুস্কান (Etruscan) চিহ্নের ওপর ভিত্তি করে এটি তৈরি হয়। মাত্র সাতটি মূল অক্ষর (I=1, V=5, X=10, L=50, C=100, D=500, M=1000) দিয়ে গঠিত এই পদ্ধতি হাজার বছরেরও বেশি সময় ইউরোপে প্রচলিত ছিল। বর্তমানেও ঘড়ির ডায়াল, বইয়ের অধ্যায়, সিনেমার সিক্যুয়েল, রাজা-রানির উপাধি ও স্মৃতিস্তম্ভে এটি সমানভাবে ব্যবহৃত হচ্ছে।"
+        },
+        en: {
+          title: "Number to Roman (Reversible)",
+          desc: "Converts numbers (1–3999) into Roman numerals (e.g., 2026 → MMXXVI) and automatically converts Roman numerals back to numbers.",
+          guide: "For mobile numbers, enter digits with spaces like: 01234 5678 90."
+        },
+        bn: {
+          title: "Number to Roman (রিভার্সিবল)",
+          desc: "যেকোনো সংখ্যাকে (১–৩৯৯৯) রোমান সংখ্যায় রূপান্তর করে (যেমন: 2026 → MMXXVI) এবং রোমান সংখ্যা দিলে আবার সাধারণ সংখ্যায় ফিরিয়ে আনে।",
+          guide: "মোবাইল নাম্বার রূপান্তর করতে স্পেস দিয়ে লিখুন: 01234 5678 90।"
+        }
+      },
+      {
+        id: "text-to-roman-2026-12-25",
+        date: "25 Dec 2026",
+        category: "Text to Roman",
+        isLatest: false,
+        dot: "dot-pink",
+        badge: "25 DEC 2026",
+        infoKey: "romantext",
+        mappingGuide: {
+          en: "Origin & Evolution: Text to Roman blends ancient classical epigraphy with modern substitution cryptography (A1Z26). While the Roman Empire used Latin letters to denote numerals, modern puzzle makers combined alphabetical index mapping (A=1 to Z=26) with Roman notation (I to XXVI) to create layered ciphers. Today it remains popular in treasure hunts, escape rooms, and secret group-chat challenges.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: টেক্সট টু রোমান মূলত প্রাচীন রোমান শিলালিপির ঐতিহ্য এবং আধুনিক A1Z26 সাবস্টিটিউশন ক্রিপ্টোগ্রাফির একটি সৃজনশীল মেলবন্ধন। প্রাচীন রোমে ল্যাটিন অক্ষর দিয়ে সংখ্যা লেখা হতো, আর আধুনিক ধাঁধাঁ-নির্মাতারা বর্ণমালার অবস্থান (A=1 থেকে Z=26)-কে রোমান সংখ্যায় (I থেকে XXVI) রূপান্তর করে এটি তৈরি করেছেন। বর্তমানে ট্রেজার হান্ট, এস্কেপ রুম ও বন্ধুদের সিক্রেট চ্যাটে এটি বেশ জনপ্রিয়।"
+        },
+        en: {
+          title: "Text to Roman (Reversible)",
+          desc: "Maps English letters A=I through Z=XXVI into Roman numerals and decodes them back to text.",
+          guide: "Example: HI → VIII-IX. Paste VIII-IX back to restore HI."
+        },
+        bn: {
+          title: "Text to Roman (রিভার্সিবল)",
+          desc: "ইংরেজি অক্ষর A=I থেকে Z=XXVI অনুযায়ী টেক্সটকে রোমান সংখ্যায় এবং রোমান থেকে টেক্সটে রূপান্তর করে।",
+          guide: "উদাহরণ: HI → VIII-IX। ডিকোড করতে VIII-IX আবার পেস্ট করুন।"
+        }
+      },
+      {
         id: "ux-theme-zoom-sound-2026-12-25",
         date: "25 Dec 2026",
         category: "UX & Appearance",
@@ -3521,6 +4349,10 @@
         dot: "dot-cyan",
         badge: "LATEST",
         infoKey: "reverse",
+        mappingGuide: {
+          en: "Evolution of Interface Design: Modern glassmorphic interfaces evolved from frosted-glass UI concepts introduced in desktop and mobile operating systems to improve depth and visual hierarchy. Today, MagicText Hub combines adaptive Auto/Dark/Light mode parity, crisp dot-grid backgrounds, haptic-like sound feedback, and live per-letter animation to deliver a seamless app-like experience on both mobile and desktop.",
+          bn: "ডিজাইন ও প্রযুক্তির বিবর্তন: আধুনিক লিকুইড-গ্লাস বা গ্লাসমরফিক ইউজার ইন্টারফেস ডেস্কটপ ও মোবাইল অপারেটিং সিস্টেমের ফ্রস্টেড-গ্লাস কনসেপ্ট থেকে এসেছে, যা কনটেন্টের গভীরতা ও সৌন্দর্য বাড়ায়। বর্তমানে MagicText Hub-এ Auto/Dark/Light মোড, সূক্ষ্ম ডট-গ্রিড ব্যাকগ্রাউন্ড, ক্লিক ও টাইপিং সাউন্ড ইফেক্ট এবং লাইভ অক্ষর অ্যানিমেশন যুক্ত করে মোবাইল ও ডেস্কটপে অ্যাপের মতো অভিজ্ঞতা দেওয়া হচ্ছে।"
+        },
         en: {
           title: "Major UX Update: Sound, Light/Dark/Auto Mode, Typing Animation",
           desc: "Comprehensive upgrade across multiple sections: (1) Sound effects added to all buttons including Auto-Decode Solver selection options. (2) Fixed the 'Popular' badge layout wrap inside 3-column Grid Mode. (4) Added smooth per-letter zoom-in to zoom-out animation with color flash while typing in live previews. (5) Increased background dot-grid opacity for a crisp yet comfortable visual feel. (6) Added full Auto / Dark / Light theme mode switching inside Settings (Auto is default).",
@@ -3540,7 +4372,11 @@
         dot: "dot-emerald",
         badge: "LATEST",
         infoKey: "mirror",
-        mappingGuide: "A-Z ↔ Z-A (a-z ↔ z-a): A↔Z (a↔z), B↔Y (b↔y), C↔X (c↔x), D↔W (d↔w), E↔V (e↔v), F↔U (f↔u), G↔T (g↔t), H↔S (h↔s), I↔R (i↔r), J↔Q (j↔q), K↔P (k↔p), L↔O (l↔o), M↔N (m↔n). প্রাচীন হিব্রু Atbash ঐতিহ্য থেকে উদ্ভূত এই মিরর সাইফারে প্রতিটি অক্ষর বিপরীত অবস্থান থেকে প্রতিস্থাপিত হয়।",
+        mappingGuide: {
+          en: "A-Z ↔ Z-A (a-z ↔ z-a): A↔Z (a↔z), B↔Y (b↔y), C↔X (c↔x), D↔W (d↔w), E↔V (e↔v), F↔U (f↔u), G↔T (g↔t), H↔S (h↔s), I↔R (i↔r), J↔Q (j↔q), K↔P (k↔p), L↔O (l↔o), M↔N (m↔n). Derived from the ancient Hebrew Atbash tradition, this mirror cipher substitutes every letter with its opposite position in the alphabet.",
+          bn: "A-Z ↔ Z-A (a-z ↔ z-a): A↔Z (a↔z), B↔Y (b↔y), C↔X (c↔x), D↔W (d↔w), E↔V (e↔v), F↔U (f↔u), G↔T (g↔t), H↔S (h↔s), I↔R (i↔r), J↔Q (j↔q), K↔P (k↔p), L↔O (l↔o), M↔N (m↔n)। প্রাচীন হিব্রু Atbash ঐতিহ্য থেকে উদ্ভূত এই মিরর সাইফারে প্রতিটি অক্ষর বিপরীত অবস্থান থেকে প্রতিস্থাপিত হয়।"
+        },
+        showMirrorTable: true,
         en: { title: "Daily Mystery Banner & Auto-Init Fix", desc: "Fixed Daily Mystery initialization so today's secret code loads immediately on page open instead of only after completing a challenge.", guide: "Tap 'Decode' on the top banner to open today's code directly in the Auto-Decode Solver." },
         bn: { title: "ডেইলি মিস্ট্রি ব্যানার ফিক্স", desc: "পেজ লোড হওয়ার সাথে সাথেই আজকের গোপন কোড (Daily Mystery) সঠিকভাবে লোড ও আপডেট হওয়ার বাগটি ফিক্স করা হয়েছে।", guide: "উপরের ব্যানারের 'ডিকোড করুন' বাটনে ট্যাপ করলেই সরাসরি সলভারে খুলে যাবে।" }
       },
@@ -3552,6 +4388,10 @@
         dot: "dot-violet",
         badge: "LATEST",
         infoKey: "rot13",
+        mappingGuide: {
+          en: "Origin & Evolution: Automated cryptanalysis began in earnest during the 20th century, famously highlighted by Allied codebreakers at Bletchley Park decoding complex wartime ciphers. Today, algorithmic pattern detection lets software instantly recognize Morse, Binary, Base64, ROT13, Atbash, and Pigpen encodings—turning hours of manual trial-and-error into a single instant tap.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: স্বয়ংক্রিয় কোড ভাঙা বা অটোমেটেড ক্রিপ্ট্যানালাইসিসের যাত্রা বিংশ শতাব্দীতে বিশেষ গতি পায়, যার অন্যতম বিখ্যাত উদাহরণ ছিল ব্লেচলি পার্কের (Bletchley Park) কোডব্রেকারদের কাজ। বর্তমানে আধুনিক অ্যালগরিদম প্যাটার্ন শনাক্ত করে এক ক্লিকেই মোর্স, বাইনারি, Base64, ROT13, মিরর সাইফার ও পিগপেন কোডের সম্ভাব্য অর্থ বের করে ফেলতে পারে।"
+        },
         en: { title: "Expanded Auto-Decode Solver", desc: "Solver now automatically detects and decodes ROT13, Base64, Braille, NATO Phonetic, Roman, and Pigpen codes alongside Reverse, Mirror, Morse, and Binary.", guide: "Paste any encoded secret message into the Solver to see all possible decodes at once." },
         bn: { title: "উন্নত পাজল সলভার (Auto-Decode)", desc: "রিভার্স, মিরর, মোর্স ও বাইনারির পাশাপাশি এখন ROT13, Base64, ব্রেইল, NATO, রোমান ও Pigpen কোডও স্বয়ংক্রিয়ভাবে ডিকোড হবে।", guide: "যেকোনো গোপন কোড পেস্ট করলেই এক সাথে সব সম্ভাব্য ডিকোড দেখতে পাবেন।" }
       },
@@ -3563,6 +4403,10 @@
         dot: "dot-violet",
         badge: "LATEST",
         infoKey: "stylish",
+        mappingGuide: {
+          en: "Origin & Evolution: Streak and milestone systems evolved from classic arcade high-score boards and behavioral psychology concepts of habit loops. Popularized in the 2010s by learning and social platforms, daily streaks reward consistency with badges and visual milestones—keeping puzzle solving engaging and motivating every single day.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: ডেইলি স্ট্রিক ও মাইলস্টোন ব্যাজ সিস্টেম মূলত পুরনো আর্কেড গেমের হাই-স্কোর বোর্ড এবং মানুষের অভ্যাস গঠনের মনোবিজ্ঞান (habit loop) থেকে এসেছে। ২০১০-এর দশকে বিভিন্ন লার্নিং ও সোশ্যাল অ্যাপ এটি জনপ্রিয় করে তোলে। বর্তমানে নিয়মিত ধাঁধা সমাধান ও চ্যালেঞ্জে অংশগ্রহণকে আরও আনন্দদায়ক করতে এটি দারুণভাবে ব্যবহৃত হচ্ছে।"
+        },
         en: { title: "Streak Milestones & Popup", desc: "3, 7, and 30-day badges with daily challenge tracking.", guide: "Tap the top streak pill to view best streak and reset." },
         bn: { title: "স্ট্রিক মাইলস্টোন ও পপআপ", desc: "৩, ৭ ও ৩০ দিনের ব্যাজসহ ডেইলি চ্যালেঞ্জ হিসাব।", guide: "উপরের স্ট্রিক ব্যাজে ট্যাপ করে বেস্ট স্ট্রিক ও রিসেট দেখুন।" }
       },
@@ -3574,6 +4418,10 @@
         dot: "dot-pink",
         badge: "LATEST",
         infoKey: "mirrortext",
+        mappingGuide: {
+          en: "Origin & Evolution: Mirror writing dates back centuries—most famously used by Renaissance polymath Leonardo da Vinci in his personal notebooks so his notes could be read easily with a mirror. In the digital age, Unicode introduced inverted and rotated phonetic glyphs, allowing software to flip everyday sentences 180° upside down across chat apps and social media.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: উল্টো বা আয়নার মতো লেখা (mirror writing)-র ইতিহাস শতাব্দী প্রাচীন। রেনেসাঁ যুগের বিখ্যাত বিজ্ঞানী ও শিল্পী লিওনার্দো দা ভিঞ্চি তাঁর ব্যক্তিগত নোটবুকে এই পদ্ধতি ব্যবহার করতেন, যা আয়নায় ধরে সহজে পড়া যেত। ডিজিটাল যুগে ইউনিকোড (Unicode)-এর উল্টো ও ঘোরানো বর্ণ ব্যবহার করে এখন যেকোনো মেসেজ ১৮০° উল্টে বন্ধুদের চমকে দেওয়া যায়।"
+        },
         en: { title: "180° Mirror Text", desc: "Upside-down glyph flipping like a reflection in water or a mirror.", guide: "Re-entering the flipped text restores the original message." },
         bn: { title: "১৮০° Mirror Text", desc: "আয়নায় বা পানিতে প্রতিচ্ছবির মতো লেখা ১৮০° উল্টে দেখায়।", guide: "উল্টো লেখা আবার দিলে মূল লেখা ফিরে আসে।" }
       },
@@ -3585,7 +4433,11 @@
         dot: "dot-amber",
         badge: "24 DEC 2026",
         infoKey: "mirror",
-        mappingGuide: "A-Z ↔ Z-A (a-z ↔ z-a): A↔Z (a↔z), B↔Y (b↔y), C↔X (c↔x), D↔W (d↔w), E↔V (e↔v), F↔U (f↔u), G↔T (g↔t), H↔S (h↔s), I↔R (i↔r), J↔Q (j↔q), K↔P (k↔p), L↔O (l↔o), M↔N (m↔n). প্রাচীন হিব্রু Atbash ঐতিহ্য থেকে উদ্ভূত এই মিরর সাইফারে প্রতিটি অক্ষর বিপরীত অবস্থান থেকে প্রতিস্থাপিত হয়।",
+        mappingGuide: {
+          en: "A-Z ↔ Z-A (a-z ↔ z-a): A↔Z (a↔z), B↔Y (b↔y), C↔X (c↔x), D↔W (d↔w), E↔V (e↔v), F↔U (f↔u), G↔T (g↔t), H↔S (h↔s), I↔R (i↔r), J↔Q (j↔q), K↔P (k↔p), L↔O (l↔o), M↔N (m↔n). Derived from the ancient Hebrew Atbash tradition, this mirror cipher substitutes every letter with its opposite position in the alphabet.",
+          bn: "A-Z ↔ Z-A (a-z ↔ z-a): A↔Z (a↔z), B↔Y (b↔y), C↔X (c↔x), D↔W (d↔w), E↔V (e↔v), F↔U (f↔u), G↔T (g↔t), H↔S (h↔s), I↔R (i↔r), J↔Q (j↔q), K↔P (k↔p), L↔O (l↔o), M↔N (m↔n)। প্রাচীন হিব্রু Atbash ঐতিহ্য থেকে উদ্ভূত এই মিরর সাইফারে প্রতিটি অক্ষর বিপরীত অবস্থান থেকে প্রতিস্থাপিত হয়।"
+        },
+        showMirrorTable: true,
         en: { title: "Mirror Cipher (Atbash)", desc: "A↔Z, B↔Y secret letter substitution.", guide: "Run the encoded text through Mirror Cipher again to decode." },
         bn: { title: "Mirror Cipher (Atbash)", desc: "A↔Z, B↔Y অনুযায়ী সিক্রেট কোডে রূপান্তর।", guide: "একই টুলে কোডটি আবার দিলে মূল লেখা পাওয়া যাবে।" }
       },
@@ -3597,6 +4449,10 @@
         dot: "dot-cyan",
         badge: "24 DEC 2026",
         infoKey: "number",
+        mappingGuide: {
+          en: "Origin & Evolution: Mapping letters to numbers (A=1, B=2 ... Z=26), widely known as the A1Z26 cipher, traces its roots to ancient alphanumeric systems such as Greek isopsephy and Hebrew gematria. Because it is easy to remember yet hides words at a glance, it remains one of the most popular starter ciphers in cryptography education, escape rooms, and secret notes.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: অক্ষরকে সংখ্যায় রূপান্তর করার পদ্ধতি (A=1, B=2 ... Z=26), যা A1Z26 সাইফার নামে পরিচিত, প্রাচীন গ্রিক ও হিব্রু আলফানিউমেরিক হিসাবের ঐতিহ্য থেকে এসেছে। এটি মনে রাখা খুব সহজ হলেও সাধারণ চোখে মেসেজটি লুকিয়ে রাখতে পারে। তাই বর্তমানেও ক্রিপ্টোগ্রাফি শেখা, এস্কেপ রুম ও বন্ধুদের গোপন বার্তায় এটি বহুল ব্যবহৃত।"
+        },
         en: { title: "Text to Number", desc: "Convert letters into numbers using A=1 to Z=26.", guide: "Auto-detects numeric codes to decode back to text." },
         bn: { title: "Text to Number", desc: "A=1 থেকে Z=26 অনুযায়ী অক্ষরকে সংখ্যায় বদলায়।", guide: "সংখ্যা কোড দিলে স্বয়ংক্রিয়ভাবে টেক্সটে ডিকোড করে।" }
       },
@@ -3608,6 +4464,10 @@
         dot: "dot-cyan",
         badge: "24 DEC 2026",
         infoKey: "keyright",
+        mappingGuide: {
+          en: "Origin & Evolution: Inspired by the QWERTY keyboard layout patented by Christopher Latham Sholes in the 1870s, KeyShift Right is a modern physical-substitution cipher. Instead of shifting alphabetically like the Caesar cipher, it shifts every typed key one position to the right on the keyboard—turning casual typing into a clever puzzle widely shared across digital chats.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: ১৮৭০-এর দশকে ক্রিস্টোফার ল্যাথাম শোলস উদ্ভাবিত QWERTY কী-বোর্ড লেআউটের ওপর ভিত্তি করে এই আধুনিক সাইফারটি তৈরি। প্রাচীন সিজার সাইফারের মতো বর্ণমালার ক্রম না মেনে, এটি কী-বোর্ডের প্রতিটি অক্ষরকে তার ঠিক ডানের অক্ষরে সরিয়ে দেয়। বর্তমানে অনলাইন চ্যাট ও বন্ধুদের মজার ধাঁধায় এটি দারুণ জনপ্রিয়।"
+        },
         en: { title: "KeyShift Right", desc: "Shifts each character one key to the right on QWERTY.", guide: "Use KeyShift Left to decode back." },
         bn: { title: "KeyShift Right", desc: "QWERTY কী-বোর্ডে ডানের অক্ষরে ১ ঘর এগিয়ে নেয়।", guide: "ডিকোড করতে KeyShift Left ব্যবহার করুন।" }
       },
@@ -3619,6 +4479,10 @@
         dot: "dot-emerald",
         badge: "24 DEC 2026",
         infoKey: "keyleft",
+        mappingGuide: {
+          en: "Origin & Evolution: KeyShift Left is the natural counterpart to KeyShift Right, built on the same iconic 19th-century QWERTY keyboard geometry. By sliding every character one key to the left, it both encodes fresh secret notes and decodes messages created with a rightward shift—keeping classic keyboard-based wordplay alive on today’s touchscreens.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: KeyShift Left হলো KeyShift Right-এর বিপরীত ও পরিপূরক পদ্ধতি, যা একই ঐতিহ্যবাহী QWERTY কী-বোর্ড নকশার ওপর ভিত্তি করে কাজ করে। প্রতিটি অক্ষরকে ১ ঘর বামে সরিয়ে দিয়ে এটি যেমন নতুন গোপন বার্তা তৈরি করে, তেমনি ডানদিকে শিফট করা কোড ডিকোড করতেও ব্যবহৃত হয়।"
+        },
         en: { title: "KeyShift Left", desc: "Shifts each character one key to the left on QWERTY.", guide: "Use KeyShift Right to decode back." },
         bn: { title: "KeyShift Left", desc: "QWERTY কী-বোর্ডে বামের অক্ষরে ১ ঘর এগিয়ে নেয়।", guide: "ডিকোড করতে KeyShift Right ব্যবহার করুন।" }
       },
@@ -3630,6 +4494,10 @@
         dot: "dot-cyan",
         badge: "FIRST VERSION",
         infoKey: "morse",
+        mappingGuide: {
+          en: "Origin & Evolution: Developed in the 1830s and 1840s by Samuel Morse and Alfred Vail for electric telegraphy, Morse Code transformed long-distance communication worldwide. Using short dots (.) and long dashes (-), it became essential in maritime navigation, aviation, and wartime radio. Even today, Morse remains active among amateur radio operators, emergency signaling (SOS), and assistive technology.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: ১৮৩০ ও ১৮৪০-এর দশকে টেলিগ্রাফ যোগাযোগের জন্য স্যামুয়েল মোর্স এবং আলফ্রেড ভেইল এই কোড আবিষ্কার করেন। ডট (.) এবং ড্যাশ (-) দিয়ে গঠিত এই পদ্ধতি দূরপাল্লার যোগাযোগে বিপ্লব ঘটায় এবং জাহাজ, বিমান ও রেডিও বার্তায় অপরিহার্য হয়ে ওঠে। বর্তমানেও অ্যামেচার রেডিও অপারেটর, জরুরি বিপদ সংকেত (SOS) এবং সহায়ক প্রযুক্তিতে মোর্স কোড সচল রয়েছে।"
+        },
         en: { title: "Morse Code", desc: "Encode and decode text using dots and dashes.", guide: "Auto-detects Morse input for instant decoding." },
         bn: { title: "Morse Code", desc: "ডট ও ড্যাশে এনকোড এবং ডিকোড করুন।", guide: "মোর্স কোড দিলে স্বয়ংক্রিয়ভাবে টেক্সটে ডিকোড করে।" }
       },
@@ -3641,6 +4509,10 @@
         dot: "dot-emerald",
         badge: "FIRST VERSION",
         infoKey: "alpha",
+        mappingGuide: {
+          en: "Origin & Evolution: Formalized by mathematician Gottfried Wilhelm Leibniz in 1679, the binary numeral system represents all information using just two symbols: 0 and 1. In the 20th century, Claude Shannon showed how binary logic powers electrical circuits, giving birth to modern computing. Today, every smartphone, website, image, and AI system runs on binary encoding under the hood.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: ১৬৭৯ সালে গণিতবিদ গটফ্রিড উইলহেম লাইবনিৎস বাইনারি সংখ্যা পদ্ধতির আনুষ্ঠানিক রূপ দেন, যেখানে মাত্র দুটি চিহ্ন (0 এবং 1) দিয়ে সব তথ্য প্রকাশ করা হয়। পরবর্তীতে বিংশ শতাব্দীতে ক্লড শ্যানন দেখান যে বাইনারি লজিক দিয়ে ইলেকট্রিক্যাল সার্কিট পরিচালনা করা যায়—যা আধুনিক কম্পিউটারের জন্ম দেয়। বর্তমানে প্রতিটি স্মার্টফোন, ওয়েবসাইট, ছবি ও এআই সিস্টেম এই বাইনারি কোডের ওপর ভিত্তি করেই চলে।"
+        },
         en: { title: "Alphanumeric Encoding (Binary)", desc: "Encode any text into 8-bit UTF-8 binary and decode it back.", guide: "Paste 8-bit binary blocks to auto-decode." },
         bn: { title: "Alphanumeric Encoding (Binary)", desc: "যেকোনো লেখা বাইনারিতে (0/1) এনকোড ও ডিকোড করুন।", guide: "বাইনারি কোড পেস্ট করলেই স্বয়ংক্রিয়ভাবে ডিকোড করে।" }
       },
@@ -3652,6 +4524,10 @@
         dot: "dot-pink",
         badge: "FIRST VERSION",
         infoKey: "stylish",
+        mappingGuide: {
+          en: "Origin & Evolution: The Unicode Standard was launched in 1991 to give every character, symbol, and script across the world a single universal digital code. Its Mathematical Alphanumeric Symbols block introduced bold, italic, script, monospace, and fraktur letterforms for science and math. Today, creators use those very same Unicode characters to style bios, usernames, and social media posts everywhere.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: বিশ্বের সকল ভাষা, অক্ষর ও চিহ্নকে একটি অভিন্ন ডিজিটাল কোডের আওতায় আনতে ১৯৯১ সালে ইউনিকোড (Unicode) চালু হয়। এর গাণিতিক ও বৈজ্ঞানিক প্রতীকের অংশে বোল্ড, ইটালিক, স্ক্রিপ্ট, মনোস্পেস ও ফ্র্যাকচার ফন্টের অক্ষর যুক্ত করা হয়। বর্তমানে সোশ্যাল মিডিয়া বায়ো, ইউজারনেম ও পোস্ট আকর্ষণীয় করতে এই ইউনিকোড স্টাইলগুলো ব্যাপকভাবে ব্যবহৃত হচ্ছে।"
+        },
         en: { title: "Stylish Text (Unicode Fonts)", desc: "Transform English text into fancy Unicode styles.", guide: "Choose from 12+ live font styles." },
         bn: { title: "Stylish Text (Unicode Fonts)", desc: "লেখাকে ফ্যান্সি Unicode স্টাইলে বদলান।", guide: "১২টির বেশি লাইভ ফন্ট স্টাইল থেকে পছন্দ করুন।" }
       },
@@ -3663,6 +4539,10 @@
         dot: "dot-violet",
         badge: "FIRST VERSION",
         infoKey: "reverse",
+        mappingGuide: {
+          en: "Origin & Evolution: Reversing words and sentences is one of the oldest forms of wordplay and transposition ciphers—appearing in ancient riddles, palindromes, and secret diaries long before computers existed. In modern software and social chats, grapheme-safe reversal ensures even complex scripts and emojis flip cleanly, keeping classic backward-text puzzles fun and effortless.",
+          bn: "আবিষ্কার ও চলমান ব্যবহার: শব্দ বা বাক্য উল্টে লেখা (Reverse Text) হলো প্রাচীনতম শব্দখেলা ও ট্রান্সপোজিশন সাইফারগুলোর একটি, যা কম্পিউটার আবিষ্কারের বহু আগে থেকেই ধাঁধা, প্যালিন্ড্রোম ও গোপন ডায়েরিতে ব্যবহৃত হয়ে আসছে। আধুনিক সফটওয়্যার ও চ্যাটিংয়ে এটি যেকোনো ভাষা ও ইমোজিকে সঠিকভাবে উল্টে দিতে পারে, ফলে এটি আজও সমান জনপ্রিয়।"
+        },
         en: { title: "Reverse (First Version Launch)", desc: "The original core tool — reverses any word or sentence backward.", guide: "Re-entering the reversed text restores the original message." },
         bn: { title: "Reverse (প্রথম ভার্সন)", desc: "সবার প্রথম চালু হওয়া মূল টুল — যেকোনো শব্দ বা বাক্য উল্টে দেয়।", guide: "উল্টো লেখা আবার দিলেই মূল লেখা ফিরে আসে।" }
       }
@@ -3716,6 +4596,22 @@
               </div>
               <h3 class="upd-title">${c.title}</h3>
               <p class="upd-desc">${c.desc}</p>
+              ${item.mappingGuide ? `
+              <div class="upd-tip" style="flex-direction:column;gap:6px;">
+                <div style="font-size:12.5px;line-height:1.6;">${typeof item.mappingGuide === "object" ? (item.mappingGuide[updatesLang] || item.mappingGuide.en) : item.mappingGuide}</div>
+                ${item.showMirrorTable ? `<table class="mirror-map-table">
+                  <thead><tr><th>${updatesLang === "en" ? "Uppercase Letters" : "বড় হাতের অক্ষর"}</th><th>${updatesLang === "en" ? "Lowercase Letters" : "ছোট হাতের অক্ষর"}</th></tr></thead>
+                  <tbody>
+                    ${Array.from({length: 26}, (_, i) => {
+                      const u1 = String.fromCharCode(65 + i);
+                      const u2 = String.fromCharCode(90 - i);
+                      const l1 = String.fromCharCode(97 + i);
+                      const l2 = String.fromCharCode(122 - i);
+                      return `<tr><td>${u1} - ${u2}</td><td>${l1} - ${l2}</td></tr>`;
+                    }).join("")}
+                  </tbody>
+                </table>` : ""}
+              </div>` : ""}
               <div class="upd-tip">
                 <span class="upd-tip-icon" aria-hidden="true">💡</span>
                 <div><strong>Tip: </strong>${c.guide}</div>
@@ -4820,5 +5716,113 @@ if ($("langSwapBtn")) $("langSwapBtn").setAttribute("data-lang", lang);
     };
 
   </script>
+
+  <script>
+    (function initV9Features() {
+      const MORSE_MAP = {
+        A:".-",B:"-...",C:"-.-.",D:"-..",E:".",F:"..-.",G:"--.",H:"....",I:"..",J:".---",
+        K:"-.-",L:".-..",M:"--",N:"-.",O:"---",P:".--.",Q:"--.-",R:".-.",S:"...",T:"-",
+        U:"..-",V:"...-",W:".--",X:"-..-",Y:"-.--",Z:"--..",
+        0:"-----",1:".----",2:"..---",3:"...--",4:"....-",5:".....",6:"-....",7:"--...",8:"---..",9:"----."," ":"/"
+      };
+      const toAtbash = (s) => s.replace(/[a-zA-Z]/g, (c) => {
+        const b = c <= "Z" ? 65 : 97;
+        return String.fromCharCode(b + (25 - (c.charCodeAt(0) - b)));
+      });
+      const toRot13 = (s) => s.replace(/[a-zA-Z]/g, (c) => {
+        const b = c <= "Z" ? 65 : 97;
+        return String.fromCharCode(b + ((c.charCodeAt(0) - b + 13) % 26));
+      });
+      const toMorse = (s) => s.toUpperCase().split("").map((ch) => MORSE_MAP[ch] || ch).join(" ");
+      const toBase64 = (s) => {
+        try { return btoa(unescape(encodeURIComponent(s))); } catch { return "—"; }
+      };
+
+      const qcInput = document.getElementById("qcInput");
+      const qcRunBtn = document.getElementById("qcRunBtn");
+      const updateQC = () => {
+        const val = (qcInput?.value || "").trim();
+        const set = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
+        if (!val) { set("qcAtbash", "—"); set("qcRot13", "—"); set("qcMorse", "—"); set("qcBase64", "—"); return; }
+        set("qcAtbash", toAtbash(val));
+        set("qcRot13", toRot13(val));
+        set("qcMorse", toMorse(val));
+        set("qcBase64", toBase64(val));
+      };
+      if (qcInput) qcInput.addEventListener("input", updateQC);
+      if (qcRunBtn) qcRunBtn.addEventListener("click", updateQC);
+
+      document.querySelectorAll("[data-qc-copy]").forEach((box) => {
+        box.addEventListener("click", async () => {
+          const target = document.getElementById(box.getAttribute("data-qc-copy"));
+          if (!target || target.textContent === "—") return;
+          try { await navigator.clipboard.writeText(target.textContent); } catch {}
+        });
+      });
+
+      const hsInput = document.getElementById("historySearchInput");
+      if (hsInput) hsInput.addEventListener("input", () => { if (typeof renderHistory === "function") renderHistory(); });
+
+      const shareCardBtn = document.getElementById("shareCardBtn");
+      if (shareCardBtn) {
+        shareCardBtn.addEventListener("click", () => {
+          const resEl = document.getElementById("resultText") || document.querySelector("#resultModal pre, #resultModal .result-text, #resultModal textarea");
+          const msg = (resEl ? (resEl.value ?? resEl.textContent) : "").trim() || "MagicText Hub";
+          const canvas = document.createElement("canvas");
+          canvas.width = 960;
+          canvas.height = 540;
+          const ctx = canvas.getContext("2d");
+
+          const grad = ctx.createLinearGradient(0, 0, 960, 540);
+          grad.addColorStop(0, "#0f172a");
+          grad.addColorStop(0.5, "#1e1b4b");
+          grad.addColorStop(1, "#312e81");
+          ctx.fillStyle = grad;
+          ctx.fillRect(0, 0, 960, 540);
+
+          // Glass card
+          ctx.fillStyle = "rgba(255,255,255,0.12)";
+          ctx.strokeStyle = "rgba(255,255,255,0.28)";
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.roundRect(60, 60, 840, 420, 28);
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = "#e2e8f0";
+          ctx.font = "bold 26px sans-serif";
+          ctx.fillText("MagicText Hub • Secret Card", 100, 125);
+
+          ctx.fillStyle = "#ffffff";
+          ctx.font = "28px monospace";
+          const maxW = 760;
+          const words = msg.split(/\s+/);
+          let line = "", y = 210;
+          for (const w of words) {
+            const test = line ? line + " " + w : w;
+            if (ctx.measureText(test).width > maxW) {
+              ctx.fillText(line, 100, y);
+              line = w;
+              y += 42;
+              if (y > 390) { line += "..."; break; }
+            } else {
+              line = test;
+            }
+          }
+          if (line) ctx.fillText(line, 100, y);
+
+          ctx.fillStyle = "rgba(226,232,240,0.75)";
+          ctx.font = "18px sans-serif";
+          ctx.fillText("magicwordx • Offline Glassmorphism Card", 100, 440);
+
+          const a = document.createElement("a");
+          a.download = "magicwordx-card.png";
+          a.href = canvas.toDataURL("image/png");
+          a.click();
+        });
+      }
+    })();
+  </script>
+
 </body>
 </html>
