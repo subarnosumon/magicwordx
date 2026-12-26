@@ -1,4 +1,4 @@
-const CACHE_NAME = "magictext-hub-20261224-combined-v1";
+const CACHE_NAME = "magictext-hub-20261226-v2";
 const CORE_ASSETS = [
   "/",
   "/index.html",
