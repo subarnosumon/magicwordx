@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="description" content="MagicText Hub (Magicwordx / Magic Word / Magic Tex): Reverse, 180° Mirror Text, Mirror Cipher, Text to Number, KeyShift, Morse Code, Binary, Stylish Text & Anagram/Palindrome tools in Bangla and English." />
-  <meta name="keywords" content="MagicText Hub, Magicwordx, Magic Word, Magic Tex, Mirror Text, Mirror Cipher, Reverse Text, Secret Code, Bangla Text Tools" />
+  <meta name="description" content="MagicText Hub (Magicwordx / Magic Text / Magic Tex): Reverse, 180° Mirror Text, Mirror Cipher, Text to Number, KeyShift, Morse Code, Binary, Stylish Text & Anagram/Palindrome tools in Bangla and English." />
+  <meta name="keywords" content="MagicText Hub, Magicwordx, Magic Text, Magic Tex, Mirror Text, Mirror Cipher, Reverse Text, Secret Code, Bangla Text Tools" />
   <link rel="canonical" href="https://magicwordx.netlify.app/" />
-  <meta property="og:title" content="MagicText Hub (Magicwordx) — Magic Word & Cipher Tools" />
+  <meta property="og:title" content="MagicText Hub (Magicwordx) — Magic Text & Cipher Tools" />
   <meta property="og:description" content="Flip text 180°, reverse messages, encode ciphers, and play word puzzles in Bangla and English." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://magicwordx.netlify.app/" />
   <meta property="og:image" content="https://magicwordx.netlify.app/icon-512.png" />
-  <title>MagicText Hub (Magicwordx) — Magic Word & Cipher Tools</title>
+  <title>MagicText Hub (Magicwordx) — Magic Text & Cipher Tools</title>
   <link rel="manifest" href="/manifest.json?v=20261224-combined" />
   <meta name="theme-color" content="#090d16" />
   <meta name="apple-mobile-web-app-title" content="MagicText Hub" />
@@ -1883,6 +1883,275 @@
       color: #b45309;
     }
 
+  
+    /* === Book-Style PDF Reader (PC & Mobile Compatible) === */
+    .pdf-reader-card {
+      border-radius: 26px;
+      padding: 18px;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.05));
+      backdrop-filter: blur(24px) saturate(185%);
+      -webkit-backdrop-filter: blur(24px) saturate(185%);
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 18px 38px rgba(0, 0, 0, 0.34), inset 0 1px 1px var(--glass-highlight);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pdf-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pdf-title-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .pdf-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .pdf-sub {
+      margin: 0;
+      font-size: 12.5px;
+      color: rgba(226, 232, 240, 0.8);
+    }
+    .pdf-upload-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(125, 211, 252, 0.55);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.34), rgba(168, 85, 247, 0.34));
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.14s ease, filter 0.16s ease;
+    }
+    .pdf-upload-btn:active { transform: scale(0.96); }
+    .pdf-file-input { display: none; }
+
+    .pdf-dropzone {
+      border: 1.5px dashed rgba(125, 211, 252, 0.45);
+      border-radius: 20px;
+      padding: 26px 16px;
+      text-align: center;
+      background: rgba(15, 23, 42, 0.34);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .pdf-dropzone.dragover {
+      border-color: #38bdf8;
+      background: rgba(56, 189, 248, 0.16);
+    }
+    .pdf-drop-icon { font-size: 32px; }
+    .pdf-drop-text { font-size: 14px; font-weight: 700; color: #f8fafc; }
+    .pdf-drop-hint { font-size: 11.5px; color: rgba(226, 232, 240, 0.72); }
+
+    .pdf-viewer-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pdf-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 10px 12px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.48);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .pdf-file-name {
+      font-size: 12px;
+      font-weight: 700;
+      color: #bae6fd;
+      max-width: 240px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .pdf-tool-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .pdf-btn {
+      padding: 6px 11px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8fafc;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .pdf-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+    .pdf-btn.danger {
+      border-color: rgba(244, 63, 94, 0.48);
+      background: rgba(244, 63, 94, 0.2);
+      color: #fecdd3;
+    }
+    .pdf-book-stage {
+      width: 100%;
+      overflow-x: auto;
+      padding: 14px 10px;
+      border-radius: 20px;
+      background: radial-gradient(circle at 50% 0%, rgba(148, 163, 184, 0.18), rgba(15, 23, 42, 0.56));
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 260px;
+      touch-action: pan-y;
+    }
+    .pdf-book-spread {
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      gap: 0;
+      perspective: 1400px;
+      max-width: 100%;
+    }
+    .pdf-page-slot {
+      position: relative;
+      background: #ffffff;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+    .pdf-book-spread.is-double .pdf-page-slot.left-page {
+      border-radius: 10px 2px 2px 10px;
+      box-shadow: -8px 14px 28px rgba(0, 0, 0, 0.36), inset -12px 0 18px -10px rgba(15, 23, 42, 0.28);
+    }
+    .pdf-book-spread.is-double .pdf-page-slot.right-page {
+      border-radius: 2px 10px 10px 2px;
+      box-shadow: 8px 14px 28px rgba(0, 0, 0, 0.36), inset 12px 0 18px -10px rgba(15, 23, 42, 0.28);
+    }
+    .pdf-book-spine {
+      width: 6px;
+      background: linear-gradient(90deg, rgba(15,23,42,0.45), rgba(255,255,255,0.22), rgba(15,23,42,0.45));
+      display: none;
+    }
+    .pdf-book-spread.is-double .pdf-book-spine {
+      display: block;
+    }
+    .pdf-page-slot canvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+    .pdf-nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pdf-page-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #e2e8f0;
+      padding: 6px 12px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.48);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .pdf-page-input {
+      width: 48px;
+      padding: 3px 5px;
+      border-radius: 8px;
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      background: rgba(15, 23, 42, 0.72);
+      color: #fff;
+      text-align: center;
+      font-size: 12.5px;
+      font-weight: 700;
+      outline: none;
+    }
+    .pdf-status {
+      font-size: 12px;
+      color: #a7f3d0;
+      text-align: center;
+      min-height: 16px;
+    }
+
+    /* Light Mode Support for PDF Reader */
+    body[data-mode="light"] .pdf-reader-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(241, 245, 249, 0.82)) !important;
+      border-color: rgba(15, 23, 42, 0.14);
+      color: #0f172a;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08), inset 0 1px 1px #fff;
+    }
+    body[data-mode="light"] .pdf-title,
+    body[data-mode="light"] .pdf-drop-text { color: #0f172a !important; }
+    body[data-mode="light"] .pdf-sub,
+    body[data-mode="light"] .pdf-drop-hint { color: #334155 !important; }
+    body[data-mode="light"] .pdf-dropzone {
+      background: rgba(241, 245, 249, 0.9);
+      border-color: rgba(2, 132, 199, 0.42);
+    }
+    body[data-mode="light"] .pdf-upload-btn {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.2), rgba(168, 85, 247, 0.2)) !important;
+      border-color: #0284c7 !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .pdf-toolbar,
+    body[data-mode="light"] .pdf-page-indicator {
+      background: rgba(255, 255, 255, 0.92) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .pdf-file-name { color: #0369a1 !important; }
+    body[data-mode="light"] .pdf-btn {
+      background: rgba(15, 23, 42, 0.07) !important;
+      border-color: rgba(15, 23, 42, 0.18) !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .pdf-btn.danger {
+      background: rgba(244, 63, 94, 0.15) !important;
+      border-color: rgba(225, 29, 72, 0.4) !important;
+      color: #9f1239 !important;
+    }
+    body[data-mode="light"] .pdf-page-input {
+      background: #f8fafc !important;
+      border-color: rgba(2, 132, 199, 0.45) !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .pdf-book-stage {
+      background: rgba(226, 232, 240, 0.65) !important;
+      border-color: rgba(15, 23, 42, 0.12) !important;
+    }
+    body[data-mode="light"] .pdf-status { color: #065f46 !important; }
+
   </style>
 
   <style id="magictext-polish-v5">
@@ -2015,8 +2284,707 @@
       z-index: 1;
     }
   </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+  <style id="magictext-v11-upgrades">
+    /* === 1. Anti-Screenshot / Screen Capture Shield === */
+    #captureShield {
+      position: fixed;
+      inset: 0;
+      z-index: 999999;
+      background: #000000;
+      color: #f8fafc;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      gap: 12px;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #captureShield.active {
+      display: flex !important;
+    }
+    #captureShield .shield-icon {
+      font-size: 48px;
+    }
+    #captureShield .shield-title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+    }
+    #captureShield .shield-sub {
+      font-size: 14px;
+      color: #94a3b8;
+      max-width: 340px;
+      line-height: 1.5;
+    }
+    @media print {
+      body * {
+        display: none !important;
+        visibility: hidden !important;
+      }
+      body::after {
+        content: "Cannot Capture / স্ক্রিনশট বা প্রিন্ট করা নিষিদ্ধ";
+        display: flex !important;
+        visibility: visible !important;
+        position: fixed;
+        inset: 0;
+        background: #000;
+        color: #fff;
+        font-size: 24px;
+        font-weight: 800;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    /* === 2. Continuous Scroll-Reveal / Scroll-Hide Transition === */
+    .scroll-reveal-item {
+      opacity: 0;
+      transform: translateY(34px) scale(0.96);
+      transition: opacity 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.58s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .scroll-reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* === 3. Upgraded 3D Fold/Unfold Magic PDF Reader (Mobile & PC Fullscreen) === */
+    .pdf-book-stage {
+      perspective: 2200px !important;
+      overflow: hidden !important;
+      position: relative;
+      transform-style: preserve-3d;
+    }
+    .pdf-book-spread {
+      transform-style: preserve-3d;
+      perspective: 2200px !important;
+      position: relative;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .pdf-page-slot {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      transform-style: preserve-3d;
+      will-change: transform, opacity, filter;
+    }
+    .pdf-book-spread.is-double .pdf-page-slot.left-page {
+      transform-origin: right center;
+    }
+    .pdf-book-spread.is-double .pdf-page-slot.right-page {
+      transform-origin: left center;
+    }
+
+    /* Foldable iPhone / Book 3D Flip Animations */
+    @keyframes foldFlipNextSingle {
+      0%   { transform: rotateY(0deg) scale(1); opacity: 1; filter: brightness(1); }
+      45%  { transform: rotateY(-82deg) scale(0.94); opacity: 0.35; filter: brightness(0.72); }
+      55%  { transform: rotateY(82deg) scale(0.94); opacity: 0.35; filter: brightness(0.72); }
+      100% { transform: rotateY(0deg) scale(1); opacity: 1; filter: brightness(1); }
+    }
+    @keyframes foldFlipPrevSingle {
+      0%   { transform: rotateY(0deg) scale(1); opacity: 1; filter: brightness(1); }
+      45%  { transform: rotateY(82deg) scale(0.94); opacity: 0.35; filter: brightness(0.72); }
+      55%  { transform: rotateY(-82deg) scale(0.94); opacity: 0.35; filter: brightness(0.72); }
+      100% { transform: rotateY(0deg) scale(1); opacity: 1; filter: brightness(1); }
+    }
+    @keyframes unfoldRightBook {
+      0%   { transform: rotateY(0deg); filter: brightness(1); }
+      40%  { transform: rotateY(-95deg); filter: brightness(0.68); }
+      60%  { transform: rotateY(-95deg); filter: brightness(0.68); }
+      100% { transform: rotateY(0deg); filter: brightness(1); }
+    }
+    @keyframes unfoldLeftBook {
+      0%   { transform: rotateY(0deg); filter: brightness(1); }
+      40%  { transform: rotateY(95deg); filter: brightness(0.68); }
+      60%  { transform: rotateY(95deg); filter: brightness(0.68); }
+      100% { transform: rotateY(0deg); filter: brightness(1); }
+    }
+    .pdf-book-spread.flip-next-single .pdf-page-slot.left-page {
+      animation: foldFlipNextSingle 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-origin: center center;
+    }
+    .pdf-book-spread.flip-prev-single .pdf-page-slot.left-page {
+      animation: foldFlipPrevSingle 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-origin: center center;
+    }
+    .pdf-book-spread.flip-next-double .pdf-page-slot.right-page {
+      animation: unfoldRightBook 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .pdf-book-spread.flip-prev-double .pdf-page-slot.left-page {
+      animation: unfoldLeftBook 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Fullscreen Mode — Fixed for Mobile (100dvh, safe-area-inset, zero clipping) & PC */
+    body.pdf-is-fullscreen {
+      overflow: hidden !important;
+      touch-action: none;
+    }
+    body.pdf-is-fullscreen .topbar,
+    body.pdf-is-fullscreen .install-float {
+      display: none !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen {
+      position: fixed !important;
+      inset: 0 !important;
+      width: 100vw !important;
+      height: 100dvh !important;
+      height: 100vh;
+      max-width: 100vw !important;
+      max-height: 100dvh !important;
+      z-index: 950 !important;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.14), transparent 50%),
+        #070b14 !important;
+      padding:
+        max(10px, env(safe-area-inset-top, 10px))
+        max(10px, env(safe-area-inset-right, 10px))
+        max(12px, env(safe-area-inset-bottom, 12px))
+        max(10px, env(safe-area-inset-left, 10px)) !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      gap: 8px !important;
+      box-sizing: border-box !important;
+      overflow: hidden !important;
+    }
+    body[data-mode="light"] .pdf-viewer-wrap.is-fullscreen {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.14), transparent 50%),
+        #e2e8f0 !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-toolbar {
+      flex: 0 0 auto !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      padding: 8px 10px !important;
+      gap: 6px !important;
+      flex-wrap: nowrap !important;
+      overflow-x: auto !important;
+      scrollbar-width: none;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-toolbar::-webkit-scrollbar {
+      display: none;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-file-name {
+      max-width: 110px !important;
+      flex-shrink: 1 !important;
+      font-size: 11.5px !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-tool-group {
+      flex-wrap: nowrap !important;
+      flex-shrink: 0 !important;
+      gap: 5px !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-btn {
+      padding: 6px 9px !important;
+      font-size: 11.5px !important;
+      white-space: nowrap !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-book-stage {
+      flex: 1 1 auto !important;
+      min-height: 0 !important;
+      width: 100% !important;
+      padding: 6px !important;
+      border-radius: 16px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      overflow: hidden !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-book-spread {
+      max-width: 100% !important;
+      max-height: 100% !important;
+      align-items: center !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-page-slot {
+      max-height: 100% !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-page-slot canvas {
+      max-width: 100% !important;
+      max-height: calc(100dvh - 148px) !important;
+      width: auto !important;
+      height: auto !important;
+      object-fit: contain !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-nav-bar {
+      flex: 0 0 auto !important;
+      width: 100% !important;
+      gap: 8px !important;
+      padding: 2px 0 !important;
+      flex-wrap: nowrap !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-status {
+      display: none !important;
+    }
+  </style>
+
+
+  <style id="magictext-v12-pdf-3d-fix">
+    /* === PDF Reader Fullscreen & Clipping Bug Fix === */
+    .pdf-viewer-wrap.is-fullscreen {
+      position: fixed !important;
+      inset: 0 !important;
+      width: 100vw !important;
+      height: 100dvh !important;
+      z-index: 999 !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      box-sizing: border-box !important;
+      overflow: hidden !important;
+      padding:
+        max(10px, env(safe-area-inset-top, 10px))
+        max(10px, env(safe-area-inset-right, 10px))
+        max(12px, env(safe-area-inset-bottom, 12px))
+        max(10px, env(safe-area-inset-left, 10px)) !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-toolbar {
+      flex: 0 0 auto !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      flex-wrap: nowrap !important;
+      overflow-x: auto !important;
+      gap: 6px !important;
+      padding: 8px 10px !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-book-stage {
+      flex: 1 1 0% !important;
+      min-height: 0 !important;
+      width: 100% !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      overflow: hidden !important;
+      padding: 10px !important;
+      box-sizing: border-box !important;
+      perspective: 2400px !important;
+      transform-style: preserve-3d !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-book-spread {
+      max-width: 100% !important;
+      max-height: 100% !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      transform-style: preserve-3d !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-page-slot {
+      max-width: 100% !important;
+      max-height: 100% !important;
+      overflow: hidden !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-page-slot canvas {
+      max-width: 100% !important;
+      max-height: 100% !important;
+      width: auto !important;
+      height: auto !important;
+      object-fit: contain !important;
+      display: block !important;
+    }
+    .pdf-viewer-wrap.is-fullscreen .pdf-nav-bar {
+      flex: 0 0 auto !important;
+      width: 100% !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 8px !important;
+      padding: 6px 0 2px !important;
+      flex-wrap: nowrap !important;
+    }
+
+    /* === Realistic 3D Book Page-Turn Animation === */
+    .pdf-book-stage {
+      perspective: 2400px !important;
+      transform-style: preserve-3d !important;
+    }
+    .pdf-book-spread {
+      transform-style: preserve-3d !important;
+      perspective: 2400px !important;
+    }
+    .pdf-page-slot {
+      backface-visibility: hidden !important;
+      -webkit-backface-visibility: hidden !important;
+      transform-style: preserve-3d !important;
+      will-change: transform, opacity, filter, box-shadow !important;
+    }
+    @keyframes real3DFlipNextSingle {
+      0%   { transform: perspective(2000px) rotateY(0deg) scale(1); opacity: 1; filter: brightness(1); box-shadow: 0 14px 30px rgba(0,0,0,0.38); }
+      38%  { transform: perspective(2000px) rotateY(-78deg) skewY(-2deg) scale(0.95); opacity: 0.72; filter: brightness(0.76); box-shadow: 22px 24px 42px rgba(0,0,0,0.52); }
+      52%  { transform: perspective(2000px) rotateY(78deg) skewY(2deg) scale(0.95); opacity: 0.72; filter: brightness(0.76); box-shadow: -22px 24px 42px rgba(0,0,0,0.52); }
+      100% { transform: perspective(2000px) rotateY(0deg) scale(1); opacity: 1; filter: brightness(1); box-shadow: 0 14px 30px rgba(0,0,0,0.38); }
+    }
+    @keyframes real3DFlipPrevSingle {
+      0%   { transform: perspective(2000px) rotateY(0deg) scale(1); opacity: 1; filter: brightness(1); box-shadow: 0 14px 30px rgba(0,0,0,0.38); }
+      38%  { transform: perspective(2000px) rotateY(78deg) skewY(2deg) scale(0.95); opacity: 0.72; filter: brightness(0.76); box-shadow: -22px 24px 42px rgba(0,0,0,0.52); }
+      52%  { transform: perspective(2000px) rotateY(-78deg) skewY(-2deg) scale(0.95); opacity: 0.72; filter: brightness(0.76); box-shadow: 22px 24px 42px rgba(0,0,0,0.52); }
+      100% { transform: perspective(2000px) rotateY(0deg) scale(1); opacity: 1; filter: brightness(1); box-shadow: 0 14px 30px rgba(0,0,0,0.38); }
+    }
+    @keyframes real3DUnfoldRight {
+      0%   { transform: perspective(2200px) rotateY(0deg); filter: brightness(1); box-shadow: 8px 14px 28px rgba(0,0,0,0.36); }
+      42%  { transform: perspective(2200px) rotateY(-108deg) scaleX(0.96); filter: brightness(0.65); box-shadow: -24px 18px 36px rgba(0,0,0,0.55); }
+      58%  { transform: perspective(2200px) rotateY(-108deg) scaleX(0.96); filter: brightness(0.65); box-shadow: -24px 18px 36px rgba(0,0,0,0.55); }
+      100% { transform: perspective(2200px) rotateY(0deg); filter: brightness(1); box-shadow: 8px 14px 28px rgba(0,0,0,0.36); }
+    }
+    @keyframes real3DUnfoldLeft {
+      0%   { transform: perspective(2200px) rotateY(0deg); filter: brightness(1); box-shadow: -8px 14px 28px rgba(0,0,0,0.36); }
+      42%  { transform: perspective(2200px) rotateY(108deg) scaleX(0.96); filter: brightness(0.65); box-shadow: 24px 18px 36px rgba(0,0,0,0.55); }
+      58%  { transform: perspective(2200px) rotateY(108deg) scaleX(0.96); filter: brightness(0.65); box-shadow: 24px 18px 36px rgba(0,0,0,0.55); }
+      100% { transform: perspective(2200px) rotateY(0deg); filter: brightness(1); box-shadow: -8px 14px 28px rgba(0,0,0,0.36); }
+    }
+    .pdf-book-spread.flip-next-single .pdf-page-slot.left-page {
+      animation: real3DFlipNextSingle 0.62s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transform-origin: center center !important;
+    }
+    .pdf-book-spread.flip-prev-single .pdf-page-slot.left-page {
+      animation: real3DFlipPrevSingle 0.62s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transform-origin: center center !important;
+    }
+    .pdf-book-spread.flip-next-double .pdf-page-slot.right-page {
+      animation: real3DUnfoldRight 0.68s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transform-origin: left center !important;
+    }
+    .pdf-book-spread.flip-prev-double .pdf-page-slot.left-page {
+      animation: real3DUnfoldLeft 0.68s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transform-origin: right center !important;
+    }
+  </style>
+
+
+  <style id="magictext-v13-pro-polish">
+    /* ============================================================
+       1. LIGHT MODE THEME ACCENTS (Ocean / Rose / Emerald)
+          Blended with Off-White, Light Blue-Gray & Soft Cool Gray
+       ============================================================ */
+    body[data-mode="light"] {
+      --lm-accent: #0284c7;
+      --lm-accent-2: #6366f1;
+      --lm-tint-1: rgba(56, 189, 248, 0.16);
+      --lm-tint-2: rgba(168, 85, 247, 0.12);
+      --lm-surface: rgba(248, 250, 252, 0.92);
+      --lm-card-a: #ffffff;
+      --lm-card-b: #eef6ff;
+      --lm-border: rgba(14, 116, 144, 0.18);
+      --lm-shadow: rgba(15, 23, 42, 0.08);
+      color: #0f172a;
+      background:
+        radial-gradient(circle at 12% 16%, var(--lm-tint-1), transparent 46%),
+        radial-gradient(circle at 88% 24%, var(--lm-tint-2), transparent 46%),
+        radial-gradient(circle at 50% 88%, rgba(255, 255, 255, 0.85), transparent 55%),
+        #f4f7fb !important;
+    }
+    body[data-mode="light"][data-theme="ocean"] {
+      --lm-accent: #0284c7;
+      --lm-accent-2: #2563eb;
+      --lm-tint-1: rgba(56, 189, 248, 0.24);
+      --lm-tint-2: rgba(129, 140, 248, 0.18);
+      --lm-card-a: #ffffff;
+      --lm-card-b: #e8f3ff;
+      --lm-border: rgba(2, 132, 199, 0.22);
+      --dot-color: rgba(2, 132, 199, 0.34) !important;
+      background:
+        radial-gradient(circle at 10% 14%, rgba(56, 189, 248, 0.28), transparent 44%),
+        radial-gradient(circle at 90% 22%, rgba(99, 102, 241, 0.20), transparent 46%),
+        radial-gradient(circle at 50% 90%, rgba(186, 230, 253, 0.35), transparent 55%),
+        #f0f6fc !important;
+    }
+    body[data-mode="light"][data-theme="rose"] {
+      --lm-accent: #e11d48;
+      --lm-accent-2: #c026d3;
+      --lm-tint-1: rgba(244, 63, 94, 0.22);
+      --lm-tint-2: rgba(192, 38, 211, 0.16);
+      --lm-card-a: #ffffff;
+      --lm-card-b: #fff0f5;
+      --lm-border: rgba(225, 29, 72, 0.22);
+      --dot-color: rgba(225, 29, 72, 0.30) !important;
+      background:
+        radial-gradient(circle at 10% 14%, rgba(244, 63, 94, 0.24), transparent 44%),
+        radial-gradient(circle at 90% 22%, rgba(217, 70, 239, 0.18), transparent 46%),
+        radial-gradient(circle at 50% 90%, rgba(255, 228, 230, 0.45), transparent 55%),
+        #fdf5f7 !important;
+    }
+    body[data-mode="light"][data-theme="emerald"] {
+      --lm-accent: #059669;
+      --lm-accent-2: #0d9488;
+      --lm-tint-1: rgba(16, 185, 129, 0.22);
+      --lm-tint-2: rgba(6, 182, 212, 0.16);
+      --lm-card-a: #ffffff;
+      --lm-card-b: #ecfdf5;
+      --lm-border: rgba(5, 150, 105, 0.22);
+      --dot-color: rgba(5, 150, 105, 0.30) !important;
+      background:
+        radial-gradient(circle at 10% 14%, rgba(16, 185, 129, 0.24), transparent 44%),
+        radial-gradient(circle at 90% 22%, rgba(6, 182, 212, 0.18), transparent 46%),
+        radial-gradient(circle at 50% 90%, rgba(209, 250, 229, 0.42), transparent 55%),
+        #f2faf7 !important;
+    }
+
+    /* White + Light Theme Gradient on ALL Shortcut & Category Boxes */
+    body[data-mode="light"] .card {
+      background: linear-gradient(145deg, #ffffff 0%, var(--lm-card-b) 100%) !important;
+      border: 1px solid var(--lm-border) !important;
+      box-shadow: 0 10px 26px var(--lm-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+    }
+    body[data-mode="light"] .card.reverse { background: linear-gradient(145deg, #ffffff 0%, #e0edff 100%) !important; }
+    body[data-mode="light"] .card.mirrortext { background: linear-gradient(145deg, #ffffff 0%, #fce7f3 100%) !important; }
+    body[data-mode="light"] .card.mirror { background: linear-gradient(145deg, #ffffff 0%, #fef3c7 100%) !important; }
+    body[data-mode="light"] .card.number { background: linear-gradient(145deg, #ffffff 0%, #e0f7fa 100%) !important; }
+    body[data-mode="light"] .card.numroman { background: linear-gradient(145deg, #ffffff 0%, #f3e8ff 100%) !important; }
+    body[data-mode="light"] .card.romantext { background: linear-gradient(145deg, #ffffff 0%, #ffe4e6 100%) !important; }
+    body[data-mode="light"] .card.keyright { background: linear-gradient(145deg, #ffffff 0%, #e0f2fe 100%) !important; }
+    body[data-mode="light"] .card.keyleft { background: linear-gradient(145deg, #ffffff 0%, #dcfce7 100%) !important; }
+    body[data-mode="light"] .card.morse { background: linear-gradient(145deg, #ffffff 0%, #e0e7ff 100%) !important; }
+    body[data-mode="light"] .card.alpha { background: linear-gradient(145deg, #ffffff 0%, #ccfbf1 100%) !important; }
+    body[data-mode="light"] .card.stylish { background: linear-gradient(145deg, #ffffff 0%, #fae8ff 100%) !important; }
+    body[data-mode="light"] .card.rot13 { background: linear-gradient(145deg, #ffffff 0%, #ffedd5 100%) !important; }
+    body[data-mode="light"] .card.leet { background: linear-gradient(145deg, #ffffff 0%, #d1fae5 100%) !important; }
+    body[data-mode="light"] .card.nato { background: linear-gradient(145deg, #ffffff 0%, #dbeafe 100%) !important; }
+    body[data-mode="light"] .card.base64 { background: linear-gradient(145deg, #ffffff 0%, #ede9fe 100%) !important; }
+    body[data-mode="light"] .card.scramble { background: linear-gradient(145deg, #ffffff 0%, #fef9c3 100%) !important; }
+    body[data-mode="light"] .card.zalgo { background: linear-gradient(145deg, #ffffff 0%, #ffe4e6 100%) !important; }
+    body[data-mode="light"] .card.braille { background: linear-gradient(145deg, #ffffff 0%, #e2e8f0 100%) !important; }
+    body[data-mode="light"] .card.vigenere { background: linear-gradient(145deg, #ffffff 0%, #dcfce7 100%) !important; }
+    body[data-mode="light"] .card.invisible { background: linear-gradient(145deg, #ffffff 0%, #e2e8f0 100%) !important; }
+    body[data-mode="light"] .card.pigpen { background: linear-gradient(145deg, #ffffff 0%, #fef3c7 100%) !important; }
+    body[data-mode="light"] .card.ascii { background: linear-gradient(145deg, #ffffff 0%, #ede9fe 100%) !important; }
+    body[data-mode="light"] .card.vault { background: linear-gradient(145deg, #ffffff 0%, #d1fae5 100%) !important; }
+    body[data-mode="light"] .card.stego { background: linear-gradient(145deg, #ffffff 0%, #f3e8ff 100%) !important; }
+
+    /* Shortcut / Puzzle buttons in Light Mode with white + light gradient */
+    body[data-mode="light"] .puzzle-gen-btn {
+      background: linear-gradient(145deg, #ffffff 0%, var(--lm-card-b) 100%) !important;
+      border: 1px solid var(--lm-border) !important;
+      color: #0f172a !important;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06), inset 0 1px 0 #ffffff !important;
+    }
+    body[data-mode="light"] .view-mode-btn.active,
+    body[data-mode="light"] .theme-swatch-btn.active,
+    body[data-mode="light"] .font-size-btn.active,
+    body[data-mode="light"] .mode-btn-opt.active,
+    body[data-mode="light"] .date-chip.active,
+    body[data-mode="light"] .drawer-item.active,
+    body[data-mode="light"] .filter-chip.active {
+      background: linear-gradient(135deg, var(--lm-tint-1), var(--lm-tint-2)) !important;
+      border-color: var(--lm-accent) !important;
+      color: #0f172a !important;
+    }
+    body[data-mode="light"] .topbar,
+    body[data-mode="light"] .intro-glass,
+    body[data-mode="light"] .puzzle-bar,
+    body[data-mode="light"] .studio-panel,
+    body[data-mode="light"] .history-card,
+    body[data-mode="light"] .card.soon,
+    body[data-mode="light"] .card.surprise {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.94), var(--lm-card-b)) !important;
+      border-color: var(--lm-border) !important;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07), inset 0 1px 0 #ffffff !important;
+    }
+    body[data-mode="light"] .sec-title,
+    body[data-mode="light"] .drawer-tag,
+    body[data-mode="light"] .upd-date-tag,
+    body[data-mode="light"] .pdf-file-name {
+      color: var(--lm-accent) !important;
+    }
+    body[data-mode="light"] .btn.primary,
+    body[data-mode="light"] .studio-btn.primary {
+      background: linear-gradient(135deg, var(--lm-accent), var(--lm-accent-2)) !important;
+      color: #ffffff !important;
+      border-color: transparent !important;
+    }
+
+    /* ============================================================
+       2. PDF READER BUG FIX & REALISTIC 3D BOOK PAGE-FLIP
+       ============================================================ */
+    .pdf-book-stage {
+      perspective: 2400px !important;
+      overflow: hidden !important;
+      position: relative !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      min-height: 280px !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .pdf-book-spread {
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      transform-style: preserve-3d !important;
+      perspective: 2400px !important;
+      max-width: 100% !important;
+      margin: 0 auto !important;
+    }
+    .pdf-page-slot {
+      position: relative !important;
+      background: #ffffff !important;
+      overflow: hidden !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      backface-visibility: hidden !important;
+      -webkit-backface-visibility: hidden !important;
+      transform-style: preserve-3d !important;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.34) !important;
+    }
+    .pdf-page-slot::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      background: linear-gradient(90deg, rgba(15,23,42,0.28) 0%, rgba(255,255,255,0.18) 45%, rgba(15,23,42,0.06) 100%);
+      transition: opacity 0.35s ease;
+    }
+    .pdf-page-slot canvas {
+      display: block !important;
+      max-width: 100% !important;
+      width: auto !important;
+      height: auto !important;
+      object-fit: contain !important;
+    }
+
+    /* Realistic 3D Book Page Curl / Turn Animations */
+    @keyframes realBookFlipNextSingle {
+      0%   { transform: rotateY(0deg) skewY(0deg) scale(1); filter: brightness(1); box-shadow: 0 16px 36px rgba(0,0,0,0.32); }
+      38%  { transform: rotateY(-58deg) skewY(-2deg) scale(0.97); filter: brightness(0.84); box-shadow: -22px 18px 40px rgba(0,0,0,0.45); }
+      52%  { transform: rotateY(58deg) skewY(2deg) scale(0.97); filter: brightness(0.84); box-shadow: 22px 18px 40px rgba(0,0,0,0.45); }
+      100% { transform: rotateY(0deg) skewY(0deg) scale(1); filter: brightness(1); box-shadow: 0 16px 36px rgba(0,0,0,0.32); }
+    }
+    @keyframes realBookFlipPrevSingle {
+      0%   { transform: rotateY(0deg) skewY(0deg) scale(1); filter: brightness(1); box-shadow: 0 16px 36px rgba(0,0,0,0.32); }
+      38%  { transform: rotateY(58deg) skewY(2deg) scale(0.97); filter: brightness(0.84); box-shadow: 22px 18px 40px rgba(0,0,0,0.45); }
+      52%  { transform: rotateY(-58deg) skewY(-2deg) scale(0.97); filter: brightness(0.84); box-shadow: -22px 18px 40px rgba(0,0,0,0.45); }
+      100% { transform: rotateY(0deg) skewY(0deg) scale(1); filter: brightness(1); box-shadow: 0 16px 36px rgba(0,0,0,0.32); }
+    }
+    @keyframes realBookFlipNextDouble {
+      0%   { transform: rotateY(0deg) skewY(0deg); filter: brightness(1); }
+      45%  { transform: rotateY(-102deg) skewY(-3deg); filter: brightness(0.72); }
+      100% { transform: rotateY(0deg) skewY(0deg); filter: brightness(1); }
+    }
+    @keyframes realBookFlipPrevDouble {
+      0%   { transform: rotateY(0deg) skewY(0deg); filter: brightness(1); }
+      45%  { transform: rotateY(102deg) skewY(3deg); filter: brightness(0.72); }
+      100% { transform: rotateY(0deg) skewY(0deg); filter: brightness(1); }
+    }
+    .pdf-book-spread.flip-next-single .pdf-page-slot.left-page {
+      animation: realBookFlipNextSingle 0.68s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transform-origin: left center !important;
+    }
+    .pdf-book-spread.flip-prev-single .pdf-page-slot.left-page {
+      animation: realBookFlipPrevSingle 0.68s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transform-origin: right center !important;
+    }
+    .pdf-book-spread.flip-next-double .pdf-page-slot.right-page {
+      animation: realBookFlipNextDouble 0.72s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transform-origin: left center !important;
+    }
+    .pdf-book-spread.flip-prev-double .pdf-page-slot.left-page {
+      animation: realBookFlipPrevDouble 0.72s cubic-bezier(0.22, 1, 0.36, 1) !important;
+      transform-origin: right center !important;
+    }
+    .pdf-book-spread.flip-next-single .pdf-page-slot::after,
+    .pdf-book-spread.flip-prev-single .pdf-page-slot::after,
+    .pdf-book-spread.flip-next-double .pdf-page-slot.right-page::after,
+    .pdf-book-spread.flip-prev-double .pdf-page-slot.left-page::after {
+      opacity: 1 !important;
+    }
+  </style>
+
+
+  <style id="magictext-v14-lightmode-fix">
+    /* === Image 2: Streak Pill High-Contrast Visibility in Light Mode === */
+    body[data-mode="light"] .streak-pill {
+      background: rgba(245, 158, 11, 0.24) !important;
+      border: 1.5px solid #d97706 !important;
+      color: #78350f !important;
+      font-weight: 800 !important;
+      box-shadow: 0 2px 8px rgba(217, 119, 6, 0.16) !important;
+    }
+    body[data-mode="light"] .streak-pill.m3 {
+      background: rgba(14, 165, 233, 0.2) !important;
+      border-color: #0284c7 !important;
+      color: #0c4a6e !important;
+    }
+    body[data-mode="light"] .streak-pill.m7 {
+      background: rgba(168, 85, 247, 0.2) !important;
+      border-color: #7e22ce !important;
+      color: #581c87 !important;
+    }
+    body[data-mode="light"] .streak-pill.m30 {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.32), rgba(244, 63, 94, 0.22)) !important;
+      border-color: #b45309 !important;
+      color: #78350f !important;
+    }
+
+    /* === Images 3 & 4: Crisp High-Contrast Light Mode Text === */
+    body[data-mode="light"] .stay-tuned,
+    body[data-mode="light"] .soon-badge,
+    body[data-mode="light"] .soon-desc,
+    body[data-mode="light"] .card.surprise h1,
+    body[data-mode="light"] .card.surprise .sub,
+    body[data-mode="light"] .card.soon div,
+    body[data-mode="light"] .streak-stat-lbl,
+    body[data-mode="light"] .streak-stat-num,
+    body[data-mode="light"] .milestone-item,
+    body[data-mode="light"] .upd-desc,
+    body[data-mode="light"] .upd-tip,
+    body[data-mode="light"] .info-text,
+    body[data-mode="light"] .info-box,
+    body[data-mode="light"] .status,
+    body[data-mode="light"] .shortcut-hint,
+    body[data-mode="light"] .history-mode,
+    body[data-mode="light"] .history-text,
+    body[data-mode="light"] .qc-title,
+    body[data-mode="light"] .qc-label,
+    body[data-mode="light"] .qc-val,
+    body[data-mode="light"] .lang-toggle-opt {
+      color: #0f172a !important;
+      opacity: 1 !important;
+    }
+    body[data-mode="light"] .status {
+      color: #065f46 !important;
+      font-weight: 700 !important;
+    }
+    body[data-mode="light"] .lang-toggle-wrap {
+      background: rgba(15, 23, 42, 0.08) !important;
+      border-color: rgba(15, 23, 42, 0.2) !important;
+    }
+    body[data-mode="light"] .lang-toggle-wrap[data-lang="bn"] .lang-toggle-opt[data-opt="bn"],
+    body[data-mode="light"] .lang-toggle-wrap[data-lang="en"] .lang-toggle-opt[data-opt="en"] {
+      color: #ffffff !important;
+    }
+    body[data-mode="light"] .streak-stat-box {
+      background: rgba(241, 245, 249, 0.95) !important;
+      border-color: rgba(15, 23, 42, 0.16) !important;
+    }
+    body[data-mode="light"] .cipher-pill {
+      background: rgba(14, 165, 233, 0.18) !important;
+      border-color: #0284c7 !important;
+      color: #0369a1 !important;
+    }
+  </style>
+
 </head>
-<body>
+<body data-mode="dark" data-theme="ocean">
+
+  <div id="captureShield" role="alert" aria-live="assertive">
+    <div class="shield-icon">🔒</div>
+    <div class="shield-title" id="shieldTitle">Cannot Capture</div>
+    <div class="shield-sub" id="shieldSub">স্ক্রিনশট নেওয়া বা স্ক্রিন ক্যাপচার করা এই ওয়েবসাইটে সম্পূর্ণ নিষিদ্ধ। অনুগ্রহ করে পেজে ফিরে যান।</div>
+  </div>
+
   <div id="flashOverlay">⚡ MORSE FLASH ⚡</div>
   <div class="update-banner" id="updateBanner">
     <div>
@@ -2062,7 +3030,7 @@
     </section>
 
     <section class="section" id="magicSection">
-      <div class="sec-title" id="secMagic">✨ ম্যাজিক ওয়ার্ড</div>
+      <div class="sec-title" id="secMagic">✨ ম্যাজিক টেক্সট</div>
 
       <div class="puzzle-bar">
         <div>
@@ -2561,6 +3529,16 @@
       </div>
     </section>
 
+    <section class="section hidden" id="pdfReaderSection">
+      <div class="sec-title" id="secPdfReader">📚 ম্যাজিক পিডিএফ রিডার — আসছে</div>
+      <div class="card surprise">
+        <div style="font-size:34px;">📖</div>
+        <h1 id="pdfSoonHeading">শীঘ্রই আসছে...</h1>
+        <p class="sub" id="pdfSoonText" style="line-height:1.7; max-width:520px; margin:0 auto;">এই সেকশনে যেকোনো PDF ফাইল আপলোড করলে আপনি সরাসরি লাইভ বই পড়ার মতো করে বাস্তবসম্মত থ্রিডি (3D) ভিউতে পড়তে পারবেন। আপনার ফাইলটি সম্পূর্ণ আপনার ডিভাইসেই লোকালি ওপেন হবে—এটি কোনো সার্ভারে বা অনলাইনে আপলোড করা হবে না।</p>
+        <div class="stay-tuned" id="pdfSoonStay">সঙ্গেই থাকুন...</div>
+      </div>
+    </section>
+
     <section class="section hidden" id="historySection">
       <div class="history-card" id="historyCard">
         <div class="history-head">
@@ -2637,7 +3615,11 @@
       </div>
       <button class="drawer-item active" data-view="magic" type="button">
         <span id="navHome">🏠 হোমপেজ</span>
-        <span class="drawer-tag" id="tagHome">ম্যাজিক ওয়ার্ড</span>
+        <span class="drawer-tag" id="tagHome">ম্যাজিক টেক্সট</span>
+      </button>
+      <button class="drawer-item" data-view="pdf" type="button">
+        <span id="navPdf">📚 ম্যাজিক পিডিএফ রিডার</span>
+        <span class="drawer-tag" id="tagPdf">আসছে</span>
       </button>
       <button class="drawer-item" data-view="math" type="button">
         <span id="navMath">🧮 মজার অঙ্ক</span>
@@ -2807,8 +3789,8 @@
       <div style="margin-top:10px;">
         <div style="font-size:12px;font-weight:700;color:#bae6fd;margin-bottom:4px;" id="colorModeLabel">🌓 অ্যাপের মোড (Theme Mode)</div>
         <div class="mode-switch-row">
-          <button type="button" class="mode-btn-opt active" data-cmode="auto">🌓 Auto</button>
-          <button type="button" class="mode-btn-opt" data-cmode="dark">🌙 Dark</button>
+          <button type="button" class="mode-btn-opt" data-cmode="auto">🌓 Auto</button>
+          <button type="button" class="mode-btn-opt active" data-cmode="dark">🌙 Dark</button>
           <button type="button" class="mode-btn-opt" data-cmode="light">☀️ Light</button>
         </div>
       </div>
@@ -3023,7 +4005,7 @@
   </div>
 
   <script>
-    const BUILD_VERSION = "20261225-magictext-final";
+    const BUILD_VERSION = "20261227-magictext-pdfreader";
     let lang = "bn", currentMode = "reverse", currentStyle = "monospace", noteType = "feedback", currentView = "magic";
     let updatesLang = "en", selectedUpdateTab = "whats_new";
 
@@ -3417,12 +4399,12 @@
     const i18n = {
       bn: {
         drawerTitle: "মেনু",
-        navMagic: "✨ ম্যাজিক ওয়ার্ড", navMath: "🧮 মজার অঙ্ক", navCal: "📅 ক্যালেন্ডার হিসাব", navRiddle: "🧩 ধাঁধা", navGlobal: "🌐 গ্লোবাল প্যাক",
+        navMagic: "✨ ম্যাজিক টেক্সট", navMath: "🧮 মজার অঙ্ক", navCal: "📅 ক্যালেন্ডার হিসাব", navRiddle: "🧩 ধাঁধা", navGlobal: "🌐 গ্লোবাল প্যাক",
         tagLive: "চালু", tagSoon: "আসছে",
         introLead: "🎉 বন্ধুদের আড্ডায় যোগ করুন নতুন মাত্রা",
         introBody: "সিক্রেট কোড, উল্টো বার্তা কিংবা সংখ্যার ধাঁধা—নিজেদের মধ্যে তৈরি করুন এক মজার গোপন ভাষা। মেসেজ পাঠান সাংকেতিক রূপে, আর দেখুন কে সবার আগে সঠিক অর্থ উদ্ধার করতে পারে।",
         introFoot: "বুদ্ধি, কৌশল আর মজার প্রতিযোগিতায় জমে উঠুক আপনাদের গ্রুপ চ্যাট। 🔐",
-        secMagic: "✨ ম্যাজিক ওয়ার্ড",
+        secMagic: "✨ ম্যাজিক টেক্সট",
         subReverse: "যেকোনো শব্দ বা বাক্য লিখে দেখুন উল্টে যাবে।",
         subMirrorText: "আয়নায় বা পানিতে প্রতিচ্ছবির মতো ১৮০° উল্টে দেখুন।",
         subMirror: "A↔Z, B↔Y অনুযায়ী সিক্রেট কোডে লিখুন।",
@@ -3565,17 +4547,23 @@
           pigpen: { t: "Pigpen Cipher — কীভাবে কাজ করে?", d: "ইংরেজি অক্ষরকে জ্যামিতিক চিহ্নে বদলায়।", e: "<b>উদাহরণ:</b> HELLO → ⊓ ⊞ ⌊· ⌊· ⊏·।" },
           ascii: { t: "ASCII Art Banner — কীভাবে কাজ করে?", d: "ছোট শব্দকে বড় ব্লক অক্ষরের ব্যানারে রূপান্তর করে।", e: "<b>উদাহরণ:</b> MAGIC।" },
           vault: { t: "Secret Vault (AES-256) — কীভাবে কাজ করে?", d: "ব্রাউজারের Web Crypto API দিয়ে AES-GCM 256-bit এনক্রিপশন ও ডিক্রিপশন করে।", e: "<b>টিপ:</b> পাসওয়ার্ড ছাড়া কেউ ডিকোড করতে পারবে না।" },
-          stego: { t: "Image Steganography — কীভাবে কাজ করে?", d: "যেকোনো PNG/JPG ছবির ভেতরে গোপন মেসেজ লুকিয়ে ডাউনলোড করা যায় এবং পরে ছবিটি আপলোড করে মেসেজটি বের করা যায়।", e: "<b>টিপ:</b> সাধারণ চোখে ছবিতে কোনো পরিবর্তন দেখা যাবে না।" }
+          stego: { t: "Image Steganography — কীভাবে কাজ করে?", d: "যেকোনো PNG/JPG ছবির ভেতরে গোপন মেসেজ লুকিয়ে ডাউনলোড করা যায় এবং পরে ছবিটি আপলোড করে মেসেজটি বের করা যায়।", e: "<b>টিপ:</b> সাধারণ চোখে ছবিতে কোনো পরিবর্তন দেখা যাবে না।" },
+          anagram: { t: "Anagram — কীভাবে কাজ করে?", d: "একই বর্ণগুলো পুনর্বিন্যাস করে নতুন অর্থবোধক শব্দ বা বাক্যাংশ তৈরি করা হয়।", e: "<b>উদাহরণ:</b> listen ↔ silent, evil ↔ live।" },
+          palindrome: { t: "Palindrome — কীভাবে কাজ করে?", d: "যে শব্দ, সংখ্যা বা বাক্য সামনে ও পেছন—দুই দিক থেকেই একইভাবে পড়া যায়।", e: "<b>উদাহরণ:</b> madam, level, নয়ন, কনক।" },
+          uxtheme: { t: "UX, থিম ও সাউন্ড আপডেট", d: "Auto/Dark/Light মোড, ডট-গ্রিড ব্যাকগ্রাউন্ড, ক্লিক ও টাইপিং সাউন্ড এবং লাইভ অক্ষর জুম অ্যানিমেশন।", e: "<b>টিপ:</b> সেটিংস মেনু থেকে যেকোনো সময় মোড ও সাউন্ড পরিবর্তন করতে পারবেন।" },
+          v9: { t: "কুইক-কম্পেয়ার, PNG কার্ড ও হিস্ট্রি সার্চ", d: "সাইড-বাই-সাইড সাইফার প্রিভিউ (Atbash, ROT13, Morse, Base64), গ্লাসমরফিজম PNG শেয়ার কার্ড এবং হিস্ট্রি সার্চ ও পিন সুবিধা।", e: "<b>টিপ:</b> হিস্ট্রি সেকশনের নিচে কুইক-কম্পেয়ার এবং রেজাল্ট পপআপে 'কার্ড PNG' বাটন ব্যবহার করুন।" },
+          solver: { t: "Auto-Decode Solver — কীভাবে কাজ করে?", d: "যেকোনো এনকোডেড গোপন কোড পেস্ট করলে এটি স্বয়ংক্রিয়ভাবে সব সম্ভাব্য ডিকোড একসাথে দেখায়।", e: "<b>সাপোর্ট করে:</b> Reverse, Mirror, Morse, Binary, ROT13, Base64, Braille, NATO, Roman ও Pigpen।" },
+          streak: { t: "ডেইলি স্ট্রিক ও মাইলস্টোন ব্যাজ", d: "প্রতিদিন অন্তত ১টি কুইজ বা ডেইলি মিস্ট্রি সমাধান করলে স্ট্রিক কাউন্ট বাড়ে এবং ৩, ৭ ও ৩০ দিনে বিশেষ ব্যাজ আনলক হয়।", e: "<b>টিপ:</b> উপরের স্ট্রিক ব্যাজে ট্যাপ করে আপনার বেস্ট স্ট্রিক দেখুন।" }
         }
       },
       en: {
         drawerTitle: "Menu",
-        navMagic: "✨ Magic Word", navMath: "🧮 Fun Math", navCal: "📅 Calendar Magic", navRiddle: "🧩 Riddles", navGlobal: "🌐 Global Pack",
+        navMagic: "✨ Magic Text", navMath: "🧮 Fun Math", navCal: "📅 Calendar Magic", navRiddle: "🧩 Riddles", navGlobal: "🌐 Global Pack",
         tagLive: "Live", tagSoon: "Soon",
         introLead: "🎉 Add a new spark to your friend hangouts.",
         introBody: "Secret codes, reversed messages, or number puzzles—create your own playful language, send encoded notes, and see who decodes first.",
         introFoot: "Keep your group chats lively with clever and friendly challenges. 🔐",
-        secMagic: "✨ Magic Word",
+        secMagic: "✨ Magic Text",
         subReverse: "Type any word or sentence to reverse it.",
         subMirrorText: "Flip text 180° upside down like a reflection in water or a mirror.",
         subMirror: "Encode secret messages using A↔Z and B↔Y.",
@@ -3716,7 +4704,13 @@
           pigpen: { t: "Pigpen Cipher — How It Works", d: "Maps letters to geometric Masonic symbols.", e: "<b>Example:</b> HELLO." },
           ascii: { t: "ASCII Art Banner — How It Works", d: "Converts short words into block-letter banners.", e: "<b>Example:</b> MAGIC." },
           vault: { t: "Secret Vault (AES-256) — How It Works", d: "Encrypts and decrypts messages using browser-native AES-GCM 256-bit cryptography.", e: "<b>Tip:</b> Requires the exact same password to decrypt." },
-          stego: { t: "Image Steganography — How It Works", d: "Hides a secret message inside a PNG/JPG image file and extracts it later.", e: "<b>Tip:</b> The image looks completely normal." }
+          stego: { t: "Image Steganography — How It Works", d: "Hides a secret message inside a PNG/JPG image file and extracts it later.", e: "<b>Tip:</b> The image looks completely normal." },
+          anagram: { t: "Anagram — How It Works", d: "Rearranges the exact same letters to form new meaningful words or phrases.", e: "<b>Example:</b> listen ↔ silent, evil ↔ live." },
+          palindrome: { t: "Palindrome — How It Works", d: "Words, numbers, or phrases that read identically forward and backward.", e: "<b>Example:</b> madam, level, radar." },
+          uxtheme: { t: "UX, Theme & Sound Update", d: "Includes Auto/Dark/Light mode switching, dot-grid background, click & typing sound effects, and live per-letter zoom animation.", e: "<b>Tip:</b> Customize theme mode and sound anytime from Settings." },
+          v9: { t: "Quick-Compare, PNG Card & History Search", d: "Side-by-side cipher preview (Atbash, ROT13, Morse, Base64), offline PNG share card export, and history search with pinning.", e: "<b>Tip:</b> Use Quick-Compare below History and 'Card PNG' inside the result modal." },
+          solver: { t: "Auto-Decode Solver — How It Works", d: "Paste any encoded secret message to see all possible decoded outputs at once.", e: "<b>Supports:</b> Reverse, Mirror, Morse, Binary, ROT13, Base64, Braille, NATO, Roman & Pigpen." },
+          streak: { t: "Daily Streak & Milestone Badges", d: "Complete at least 1 quiz or daily mystery each day to build your streak and unlock 3, 7, and 30-day badges.", e: "<b>Tip:</b> Tap the streak pill in the top bar to view your best streak." }
         }
       }
     };
@@ -4062,7 +5056,7 @@
         isLatest: false,
         dot: "dot-pink",
         badge: "WORDPLAY",
-        infoKey: "reverse",
+        infoKey: "anagram",
         mappingGuide: {
           en: "Origin & Evolution: Anagrams date back to ancient Greece—famously used by poets like Lycophron in the 3rd century BC—and gained huge popularity in medieval Europe for hiding names, riddles, and prophecies. Even scientists like Galileo Galilei used anagrams to claim discoveries before publishing full proofs. Today, anagrams remain a staple of crossword puzzles, word games, and clever brand naming.",
           bn: "আবিষ্কার ও চলমান: অ্যানাগ্রাম (Anagram)-এর ইতিহাস প্রাচীন গ্রিসে খ্রিষ্টপূর্ব ৩য় শতক পর্যন্ত বিস্তৃত; কবি ও পণ্ডিতরা নাম, ধাঁধা ও ভবিষ্যদ্বাণী লুকাতে বর্ণ এদিক-ওদিক করে নতুন শব্দ তৈরি করতেন। গ্যালিলিও গ্যালিলির মতো বিজ্ঞানীরাও নিজের আবিষ্কারের দাবি গোপন রাখতে অ্যানাগ্রাম ব্যবহার করতেন। বর্তমানে ক্রসওয়ার্ড, ওয়ার্ড গেম ও সৃজনশীল ব্র্যান্ডিংয়ে এটি দারুণ জনপ্রিয়।"
@@ -4077,7 +5071,7 @@
         isLatest: true,
         dot: "dot-pink",
         badge: "WORDPLAY",
-        infoKey: "reverse",
+        infoKey: "palindrome",
         mappingGuide: {
           en: "Origin & Evolution: The word palindrome comes from Greek roots meaning 'running back again.' One of the earliest famous examples is the Latin Sator Square discovered in Pompeii (79 AD). Today, palindromes appear in literature, DNA sequence biology, computer science algorithms, and playful names like MADAM or LEVEL.",
           bn: "আবিষ্কার ও চলমান: প্যালিন্ড্রোম (Palindrome) শব্দটি এসেছে গ্রিক ভাষা থেকে, যার অর্থ 'আবার পেছনে ফিরে চলা'। পম্পেই নগরীতে (৭৯ খ্রিষ্টাব্দ) পাওয়া বিখ্যাত লাতিন 'স্যাটর স্কয়ার' এর অন্যতম প্রাচীন উদাহরণ। বর্তমানে সাহিত্য, ডিএনএ সিকোয়েন্স বিশ্লেষণ, প্রোগ্রামিং ও মজার শব্দখেলায় (যেমন: MADAM, LEVEL) এটি ব্যাপকভাবে ব্যবহৃত হয়।"
@@ -4348,7 +5342,7 @@
         isLatest: true,
         dot: "dot-cyan",
         badge: "LATEST",
-        infoKey: "reverse",
+        infoKey: "uxtheme",
         mappingGuide: {
           en: "Evolution of Interface Design: Modern glassmorphic interfaces evolved from frosted-glass UI concepts introduced in desktop and mobile operating systems to improve depth and visual hierarchy. Today, MagicText Hub combines adaptive Auto/Dark/Light mode parity, crisp dot-grid backgrounds, haptic-like sound feedback, and live per-letter animation to deliver a seamless app-like experience on both mobile and desktop.",
           bn: "ডিজাইন ও প্রযুক্তির বিবর্তন: আধুনিক লিকুইড-গ্লাস বা গ্লাসমরফিক ইউজার ইন্টারফেস ডেস্কটপ ও মোবাইল অপারেটিং সিস্টেমের ফ্রস্টেড-গ্লাস কনসেপ্ট থেকে এসেছে, যা কনটেন্টের গভীরতা ও সৌন্দর্য বাড়ায়। বর্তমানে MagicText Hub-এ Auto/Dark/Light মোড, সূক্ষ্ম ডট-গ্রিড ব্যাকগ্রাউন্ড, ক্লিক ও টাইপিং সাউন্ড ইফেক্ট এবং লাইভ অক্ষর অ্যানিমেশন যুক্ত করে মোবাইল ও ডেস্কটপে অ্যাপের মতো অভিজ্ঞতা দেওয়া হচ্ছে।"
@@ -4387,7 +5381,7 @@
         isLatest: true,
         dot: "dot-violet",
         badge: "LATEST",
-        infoKey: "rot13",
+        infoKey: "solver",
         mappingGuide: {
           en: "Origin & Evolution: Automated cryptanalysis began in earnest during the 20th century, famously highlighted by Allied codebreakers at Bletchley Park decoding complex wartime ciphers. Today, algorithmic pattern detection lets software instantly recognize Morse, Binary, Base64, ROT13, Atbash, and Pigpen encodings—turning hours of manual trial-and-error into a single instant tap.",
           bn: "আবিষ্কার ও চলমান ব্যবহার: স্বয়ংক্রিয় কোড ভাঙা বা অটোমেটেড ক্রিপ্ট্যানালাইসিসের যাত্রা বিংশ শতাব্দীতে বিশেষ গতি পায়, যার অন্যতম বিখ্যাত উদাহরণ ছিল ব্লেচলি পার্কের (Bletchley Park) কোডব্রেকারদের কাজ। বর্তমানে আধুনিক অ্যালগরিদম প্যাটার্ন শনাক্ত করে এক ক্লিকেই মোর্স, বাইনারি, Base64, ROT13, মিরর সাইফার ও পিগপেন কোডের সম্ভাব্য অর্থ বের করে ফেলতে পারে।"
@@ -4402,7 +5396,7 @@
         isLatest: true,
         dot: "dot-violet",
         badge: "LATEST",
-        infoKey: "stylish",
+        infoKey: "streak",
         mappingGuide: {
           en: "Origin & Evolution: Streak and milestone systems evolved from classic arcade high-score boards and behavioral psychology concepts of habit loops. Popularized in the 2010s by learning and social platforms, daily streaks reward consistency with badges and visual milestones—keeping puzzle solving engaging and motivating every single day.",
           bn: "আবিষ্কার ও চলমান ব্যবহার: ডেইলি স্ট্রিক ও মাইলস্টোন ব্যাজ সিস্টেম মূলত পুরনো আর্কেড গেমের হাই-স্কোর বোর্ড এবং মানুষের অভ্যাস গঠনের মনোবিজ্ঞান (habit loop) থেকে এসেছে। ২০১০-এর দশকে বিভিন্ন লার্নিং ও সোশ্যাল অ্যাপ এটি জনপ্রিয় করে তোলে। বর্তমানে নিয়মিত ধাঁধা সমাধান ও চ্যালেঞ্জে অংশগ্রহণকে আরও আনন্দদায়ক করতে এটি দারুণভাবে ব্যবহৃত হচ্ছে।"
@@ -4630,12 +5624,14 @@
 
     function renderView() {
       const isMagic = currentView === "magic";
+      const isPdf = currentView === "pdf";
       const isUpdates = currentView === "updates";
       $("magicSection").classList.toggle("hidden", !isMagic);
+      if ($("pdfReaderSection")) $("pdfReaderSection").classList.toggle("hidden", !isPdf);
       $("updatesSection").classList.toggle("hidden", !isUpdates);
-      $("surpriseSection").classList.toggle("hidden", isMagic || isUpdates);
+      $("surpriseSection").classList.toggle("hidden", isMagic || isPdf || isUpdates);
       if (isUpdates) renderUpdates();
-      else if (!isMagic) $("surpriseSecTitle").textContent = i18n[lang].viewTitles[currentView] || i18n[lang].surpriseHeading;
+      else if (!isMagic && !isPdf) $("surpriseSecTitle").textContent = i18n[lang].viewTitles[currentView] || i18n[lang].surpriseHeading;
       renderHistory();
       document.querySelectorAll(".drawer-item[data-view]").forEach((el) => el.classList.toggle("active", el.dataset.view === currentView));
     }
@@ -4701,6 +5697,8 @@ if ($("langSwapBtn")) $("langSwapBtn").setAttribute("data-lang", lang);
       $("cancelBtn").textContent = t.cancel; $("noteCancelBtn").textContent = t.cancel; $("noteSubmitBtn").textContent = t.submit;
       if ($("puzzleBarTitle")) $("puzzleBarTitle").textContent = t.puzzleBarTitle;
       if ($("puzzleBarSub")) $("puzzleBarSub").textContent = t.puzzleBarSub;
+      if ($("navPdf")) $("navPdf").textContent = lang === "bn" ? "📚 ম্যাজিক পিডিএফ রিডার" : "📚 Magic PDF Reader";
+      if ($("tagPdf")) $("tagPdf").textContent = t.tagSoon;
       if ($("navUpdates")) $("navUpdates").textContent = t.navUpdates;
       if ($("tagNew")) $("tagNew").textContent = t.tagNew;
       if ($("navSettings")) $("navSettings").textContent = t.navSettings;
@@ -4766,6 +5764,30 @@ if ($("langSwapBtn")) $("langSwapBtn").setAttribute("data-lang", lang);
       if ($("wordLabLiveLbl")) $("wordLabLiveLbl").textContent = t.stylePreviewLabel;
       if ($("emojiLiveLbl")) $("emojiLiveLbl").textContent = t.stylePreviewLabel;
       if ($("customLiveLbl")) $("customLiveLbl").textContent = t.stylePreviewLabel;
+      if ($("secPdfReader")) $("secPdfReader").textContent = lang === "bn"
+        ? "📚 ম্যাজিক পিডিএফ রিডার — আসছে"
+        : "📚 Magic PDF Reader — Coming Soon";
+      if ($("pdfSoonHeading")) $("pdfSoonHeading").textContent = lang === "bn" ? "শীঘ্রই আসছে..." : "Coming Soon...";
+      if ($("pdfSoonText")) $("pdfSoonText").textContent = lang === "bn"
+        ? "এই সেকশনে যেকোনো PDF ফাইল আপলোড করলে আপনি সরাসরি লাইভ বই পড়ার মতো করে বাস্তবসম্মত থ্রিডি (3D) ভিউতে পড়তে পারবেন। আপনার ফাইলটি সম্পূর্ণ আপনার ডিভাইসেই লোকালি ওপেন হবে—এটি কোনো সার্ভারে বা অনলাইনে আপলোড করা হবে না।"
+        : "When you upload a PDF file in this section, you will be able to read it in a realistic 3D view just like a live book. Your file will open completely locally on your device—it will never be uploaded to any server.";
+      if ($("pdfSoonStay")) $("pdfSoonStay").textContent = lang === "bn" ? "সঙ্গেই থাকুন..." : "Stay tuned...";
+      if ($("pdfCardTitle")) $("pdfCardTitle").textContent = lang === "bn" ? "📖 বইয়ের মতো PDF পড়ুন" : "📖 Read PDF Like a Book";
+      if ($("pdfCardSub")) $("pdfCardSub").textContent = lang === "bn"
+        ? "পিসিতে ২ পৃষ্ঠা (বুক স্প্রেড) এবং মোবাইলে ১ পৃষ্ঠা ভিউ — সোয়াইপ বা বাটনে পেজ উল্টান"
+        : "2-page book spread on PC & 1-page view on mobile — turn pages by swipe or buttons";
+      if ($("pdfUploadLabel")) $("pdfUploadLabel").textContent = lang === "bn" ? "📂 PDF ফাইল যুক্ত করুন" : "📂 Attach PDF File";
+      if ($("pdfDropText")) $("pdfDropText").textContent = lang === "bn"
+        ? "এখানে PDF ফাইল ড্র্যাগ & ড্রপ করুন অথবা ট্যাপ করে সিলেক্ট করুন"
+        : "Drag & drop a PDF file here, or tap to select";
+      if ($("pdfDropHint")) $("pdfDropHint").textContent = lang === "bn"
+        ? "ফাইল সম্পূর্ণ আপনার ডিভাইসেই ওপেন হবে — কোথাও আপলোড হবে না"
+        : "Files open locally on your device — never uploaded anywhere";
+      if ($("pdfPrevBtn")) $("pdfPrevBtn").textContent = lang === "bn" ? "← আগের পৃষ্ঠা" : "← Previous";
+      if ($("pdfNextBtn")) $("pdfNextBtn").textContent = lang === "bn" ? "পরের পৃষ্ঠা →" : "Next →";
+      if ($("pdfPageWord")) $("pdfPageWord").textContent = lang === "bn" ? "পৃষ্ঠা" : "Page";
+      if ($("pdfClearBtn")) $("pdfClearBtn").textContent = lang === "bn" ? "✕ বন্ধ" : "✕ Close";
+      if (typeof updatePdfSpreadBtnLabel === "function") updatePdfSpreadBtnLabel();
       syncInputModalTexts();
       renderView();
     }
@@ -4943,10 +5965,10 @@ if ($("langSwapBtn")) $("langSwapBtn").setAttribute("data-lang", lang);
       const metaTheme = document.querySelector('meta[name="theme-color"]');
       if (metaTheme) metaTheme.setAttribute("content", resolved === "light" ? "#f1f5f9" : "#090d16");
     }
-    let savedColorMode = localStorage.getItem(COLOR_MODE_KEY) || "auto";
+    let savedColorMode = localStorage.getItem(COLOR_MODE_KEY) || "dark";
     applyColorMode(savedColorMode);
     sysDarkMQ.addEventListener("change", () => {
-      if ((localStorage.getItem(COLOR_MODE_KEY) || "auto") === "auto") applyColorMode("auto");
+      if ((localStorage.getItem(COLOR_MODE_KEY) || "dark") === "auto") applyColorMode("auto");
     });
     document.querySelectorAll(".mode-btn-opt").forEach((b) => {
       b.onclick = () => {
@@ -5357,10 +6379,10 @@ if ($("langSwapBtn")) $("langSwapBtn").setAttribute("data-lang", lang);
       const metaTheme = document.querySelector('meta[name="theme-color"]');
       if (metaTheme) metaTheme.setAttribute("content", resolved === "light" ? "#f1f5f9" : "#090d16");
     }
-    let savedColorMode = localStorage.getItem(COLOR_MODE_KEY) || "auto";
+    let savedColorMode = localStorage.getItem(COLOR_MODE_KEY) || "dark";
     applyColorMode(savedColorMode);
     sysDarkMQ.addEventListener("change", () => {
-      if ((localStorage.getItem(COLOR_MODE_KEY) || "auto") === "auto") applyColorMode("auto");
+      if ((localStorage.getItem(COLOR_MODE_KEY) || "dark") === "auto") applyColorMode("auto");
     });
     document.querySelectorAll(".mode-btn-opt").forEach((b) => {
       b.onclick = () => {
@@ -5822,6 +6844,364 @@ if ($("langSwapBtn")) $("langSwapBtn").setAttribute("data-lang", lang);
         });
       }
     })();
+  </script>
+
+
+  <script>
+    
+    /* === Upgraded v11: 3D Fold/Unfold Magic PDF Reader, Auto Fullscreen, Scroll-Reveal & Anti-Screenshot === */
+    (function initMagicPdfReaderV11() {
+      if (typeof pdfjsLib !== "undefined") {
+        pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+      }
+
+      const fileInput = document.getElementById("pdfFileInput");
+      const dropzone = document.getElementById("pdfDropzone");
+      const viewerWrap = document.getElementById("pdfViewerWrap");
+      const fileNameEl = document.getElementById("pdfFileName");
+      const spreadEl = document.getElementById("pdfBookSpread");
+      const rightSlot = document.getElementById("pdfRightSlot");
+      const canvasLeft = document.getElementById("pdfCanvasLeft");
+      const canvasRight = document.getElementById("pdfCanvasRight");
+      const prevBtn = document.getElementById("pdfPrevBtn");
+      const nextBtn = document.getElementById("pdfNextBtn");
+      const pageInput = document.getElementById("pdfPageInput");
+      const totalPagesEl = document.getElementById("pdfTotalPages");
+      const spreadToggleBtn = document.getElementById("pdfSpreadToggleBtn");
+      const fullscreenBtn = document.getElementById("pdfFullscreenBtn");
+      const zoomInBtn = document.getElementById("pdfZoomInBtn");
+      const zoomOutBtn = document.getElementById("pdfZoomOutBtn");
+      const clearBtn = document.getElementById("pdfClearBtn");
+      const statusEl = document.getElementById("pdfStatusText");
+      const bookStage = document.getElementById("pdfBookStage");
+
+      let pdfDoc = null;
+      let currentPage = 1;
+      let zoomScale = 1.0;
+      let isDoubleMode = window.innerWidth >= 768;
+      let isFullscreen = false;
+      let isRendering = false;
+      let touchStartX = 0;
+
+      window.updatePdfSpreadBtnLabel = function () {
+        const isBn = (typeof lang !== "undefined" ? lang : "bn") === "bn";
+        if (spreadToggleBtn) {
+          spreadToggleBtn.textContent = isDoubleMode
+            ? (isBn ? "📖 ২ পৃষ্ঠা" : "📖 2-Page")
+            : (isBn ? "📄 ১ পৃষ্ঠা" : "📄 1-Page");
+        }
+        if (fullscreenBtn) {
+          fullscreenBtn.textContent = isFullscreen
+            ? (isBn ? "✕ বের হোন" : "✕ Exit")
+            : (isBn ? "⛶ ফুল স্ক্রীন" : "⛶ Full");
+        }
+      };
+
+      function setFullscreen(active) {
+        isFullscreen = !!active;
+        if (viewerWrap) viewerWrap.classList.toggle("is-fullscreen", isFullscreen);
+        document.body.classList.toggle("pdf-is-fullscreen", isFullscreen);
+        window.updatePdfSpreadBtnLabel();
+        if (pdfDoc) setTimeout(renderCurrentView, 60);
+      }
+
+      function setStatus(msg) {
+        if (statusEl) statusEl.textContent = msg || "";
+      }
+
+      function trigger3DFlipAnimation(direction) {
+        if (!spreadEl) return;
+        spreadEl.classList.remove("flip-next-single", "flip-prev-single", "flip-next-double", "flip-prev-double");
+        void spreadEl.offsetWidth;
+        const cls = isDoubleMode
+          ? (direction === "next" ? "flip-next-double" : "flip-prev-double")
+          : (direction === "next" ? "flip-next-single" : "flip-prev-single");
+        spreadEl.classList.add(cls);
+        setTimeout(() => spreadEl.classList.remove(cls), 700);
+      }
+
+      async function renderSinglePage(pageNum, canvas) {
+        const page = await pdfDoc.getPage(pageNum);
+        const stageW = Math.max(240, (bookStage?.clientWidth || window.innerWidth) - (isFullscreen ? 20 : 32));
+        const stageH = isFullscreen
+          ? Math.max(260, (bookStage?.clientHeight || (window.innerHeight - 140)) - 14)
+          : Math.max(360, window.innerHeight * 0.68);
+        const targetW = isDoubleMode ? (stageW - 12) / 2 : stageW;
+        const baseViewport = page.getViewport({ scale: 1 });
+        const scaleW = targetW / baseViewport.width;
+        const scaleH = stageH / baseViewport.height;
+        const fitScale = Math.min(scaleW, scaleH) * zoomScale;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const viewport = page.getViewport({ scale: fitScale });
+
+        canvas.width = Math.floor(viewport.width * dpr);
+        canvas.height = Math.floor(viewport.height * dpr);
+        canvas.style.width = Math.floor(viewport.width) + "px";
+        canvas.style.height = Math.floor(viewport.height) + "px";
+
+        const ctx = canvas.getContext("2d");
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, viewport.width, viewport.height);
+        await page.render({ canvasContext: ctx, viewport }).promise;
+      }
+
+      async function renderCurrentView(flipDir = null) {
+        if (!pdfDoc || isRendering) return;
+        isRendering = true;
+        const isBn = (typeof lang !== "undefined" ? lang : "bn") === "bn";
+        try {
+          if (currentPage < 1) currentPage = 1;
+          if (currentPage > pdfDoc.numPages) currentPage = pdfDoc.numPages;
+
+          if (flipDir) trigger3DFlipAnimation(flipDir);
+
+          if (isDoubleMode && pdfDoc.numPages > 1) {
+            if (currentPage % 2 === 0) currentPage = Math.max(1, currentPage - 1);
+            spreadEl.classList.add("is-double");
+            await renderSinglePage(currentPage, canvasLeft);
+            if (currentPage + 1 <= pdfDoc.numPages) {
+              rightSlot.classList.remove("hidden");
+              await renderSinglePage(currentPage + 1, canvasRight);
+            } else {
+              rightSlot.classList.add("hidden");
+            }
+          } else {
+            spreadEl.classList.remove("is-double");
+            rightSlot.classList.add("hidden");
+            await renderSinglePage(currentPage, canvasLeft);
+          }
+
+          pageInput.value = String(currentPage);
+          pageInput.max = String(pdfDoc.numPages);
+          totalPagesEl.textContent = "/ " + pdfDoc.numPages;
+          prevBtn.disabled = currentPage <= 1;
+          const step = isDoubleMode ? 2 : 1;
+          nextBtn.disabled = currentPage + step > pdfDoc.numPages && currentPage >= pdfDoc.numPages;
+          setStatus("");
+        } catch (err) {
+          setStatus(isBn ? "পৃষ্ঠা লোড করতে সমস্যা হয়েছে।" : "Error rendering page.");
+        } finally {
+          isRendering = false;
+        }
+      }
+
+      async function loadPdfFile(file) {
+        if (!file) return;
+        const isBn = (typeof lang !== "undefined" ? lang : "bn") === "bn";
+        if (typeof pdfjsLib === "undefined") {
+          setStatus(isBn ? "PDF ইঞ্জিন লোড হয়নি, ইন্টারনেট চেক করুন।" : "PDF engine failed to load. Check your connection.");
+          return;
+        }
+        try {
+          setStatus(isBn ? "⏳ PDF লোড হচ্ছে..." : "⏳ Loading PDF...");
+          const buf = await file.arrayBuffer();
+          pdfDoc = await pdfjsLib.getDocument({ data: buf }).promise;
+          currentPage = 1;
+          zoomScale = 1.0;
+          isDoubleMode = window.innerWidth >= 768;
+          fileNameEl.textContent = file.name || "book.pdf";
+          dropzone.classList.add("hidden");
+          viewerWrap.classList.remove("hidden");
+          // Auto Fullscreen on both Mobile (1-page) & PC (2-page open book)
+          setFullscreen(true);
+          await renderCurrentView();
+        } catch (err) {
+          setStatus(isBn ? "❌ ফাইলটি সঠিক PDF নয় বা খোলা যায়নি।" : "❌ Could not open this PDF file.");
+        }
+      }
+
+      if (fileInput) {
+        fileInput.addEventListener("change", (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (file) loadPdfFile(file);
+        });
+      }
+
+      if (dropzone) {
+        ["dragenter", "dragover"].forEach((ev) => {
+          dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.add("dragover"); });
+        });
+        ["dragleave", "drop"].forEach((ev) => {
+          dropzone.addEventListener(ev, (e) => { e.preventDefault(); dropzone.classList.remove("dragover"); });
+        });
+        dropzone.addEventListener("drop", (e) => {
+          const file = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+          if (file) loadPdfFile(file);
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => {
+          if (!pdfDoc || currentPage <= 1) return;
+          const step = isDoubleMode ? 2 : 1;
+          currentPage = Math.max(1, currentPage - step);
+          renderCurrentView("prev");
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+          if (!pdfDoc) return;
+          const step = isDoubleMode ? 2 : 1;
+          if (currentPage + step <= pdfDoc.numPages) {
+            currentPage += step;
+            renderCurrentView("next");
+          } else if (currentPage < pdfDoc.numPages) {
+            currentPage = pdfDoc.numPages;
+            renderCurrentView("next");
+          }
+        });
+      }
+
+      if (pageInput) {
+        pageInput.addEventListener("change", () => {
+          if (!pdfDoc) return;
+          const val = parseInt(pageInput.value, 10);
+          if (!isNaN(val)) {
+            const dir = val >= currentPage ? "next" : "prev";
+            currentPage = Math.min(Math.max(1, val), pdfDoc.numPages);
+            renderCurrentView(dir);
+          }
+        });
+      }
+
+      if (spreadToggleBtn) {
+        spreadToggleBtn.addEventListener("click", () => {
+          isDoubleMode = !isDoubleMode;
+          window.updatePdfSpreadBtnLabel();
+          renderCurrentView();
+        });
+      }
+
+      if (fullscreenBtn) {
+        fullscreenBtn.addEventListener("click", () => setFullscreen(!isFullscreen));
+      }
+
+      if (zoomInBtn) {
+        zoomInBtn.addEventListener("click", () => {
+          zoomScale = Math.min(2.2, +(zoomScale + 0.15).toFixed(2));
+          renderCurrentView();
+        });
+      }
+
+      if (zoomOutBtn) {
+        zoomOutBtn.addEventListener("click", () => {
+          zoomScale = Math.max(0.6, +(zoomScale - 0.15).toFixed(2));
+          renderCurrentView();
+        });
+      }
+
+      if (clearBtn) {
+        clearBtn.addEventListener("click", () => {
+          setFullscreen(false);
+          pdfDoc = null;
+          if (fileInput) fileInput.value = "";
+          viewerWrap.classList.add("hidden");
+          dropzone.classList.remove("hidden");
+          setStatus("");
+        });
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (!pdfDoc) return;
+        const tag = (e.target && e.target.tagName) || "";
+        if (tag === "INPUT" || tag === "TEXTAREA") return;
+        if (e.key === "ArrowLeft") prevBtn && prevBtn.click();
+        else if (e.key === "ArrowRight") nextBtn && nextBtn.click();
+        else if (e.key === "Escape" && isFullscreen) setFullscreen(false);
+      });
+
+      if (bookStage) {
+        bookStage.addEventListener("touchstart", (e) => {
+          if (e.touches && e.touches.length === 1) touchStartX = e.touches[0].clientX;
+        }, { passive: true });
+        bookStage.addEventListener("touchend", (e) => {
+          if (!pdfDoc || !e.changedTouches || e.changedTouches.length !== 1) return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(dx) > 45) {
+            if (dx < 0) nextBtn && nextBtn.click();
+            else prevBtn && prevBtn.click();
+          }
+        }, { passive: true });
+      }
+
+      window.addEventListener("resize", () => {
+        if (!pdfDoc) return;
+        const shouldDouble = window.innerWidth >= 768;
+        if (shouldDouble !== isDoubleMode) {
+          isDoubleMode = shouldDouble;
+          window.updatePdfSpreadBtnLabel();
+        }
+        renderCurrentView();
+      });
+
+      window.updatePdfSpreadBtnLabel();
+    })();
+
+    /* === Continuous Scroll-Reveal & Scroll-Hide Animation === */
+    (function initContinuousScrollReveal() {
+      const targets = document.querySelectorAll(".cards-grid .card, .intro-glass, .daily-mystery-banner, .puzzle-bar, .desktop-split > *, .pdf-reader-card, .history-card, .qc-card");
+      if (!targets.length || typeof IntersectionObserver === "undefined") return;
+      targets.forEach((el) => el.classList.add("scroll-reveal-item"));
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+          } else {
+            entry.target.classList.remove("is-visible");
+          }
+        });
+      }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
+      targets.forEach((el) => observer.observe(el));
+    })();
+
+    /* === Anti-Screenshot / Screen Capture Blackout Protection === */
+    (function initCaptureShield() {
+      const shield = document.getElementById("captureShield");
+      if (!shield) return;
+      let hideTimer = null;
+      function showShield(durationMs = 2400) {
+        shield.classList.add("active");
+        clearTimeout(hideTimer);
+        if (durationMs > 0) {
+          hideTimer = setTimeout(() => shield.classList.remove("active"), durationMs);
+        }
+      }
+      function hideShield() {
+        clearTimeout(hideTimer);
+        shield.classList.remove("active");
+      }
+
+      // Keyboard screenshot/print shortcuts
+      document.addEventListener("keydown", (e) => {
+        const key = (e.key || "").toLowerCase();
+        const isPrintScreen = e.key === "PrintScreen" || e.keyCode === 44;
+        const isMacShot = e.metaKey && e.shiftKey && ["3", "4", "5"].includes(key);
+        const isWinSnip = (e.ctrlKey || e.metaKey) && e.shiftKey && key === "s";
+        const isPrint = (e.ctrlKey || e.metaKey) && key === "p";
+        if (isPrintScreen || isMacShot || isWinSnip || isPrint) {
+          e.preventDefault();
+          try { if (navigator.clipboard) navigator.clipboard.writeText(""); } catch (_) {}
+          showShield(2600);
+        }
+      }, true);
+
+      document.addEventListener("keyup", (e) => {
+        if (e.key === "PrintScreen" || e.keyCode === 44) {
+          try { if (navigator.clipboard) navigator.clipboard.writeText(""); } catch (_) {}
+          showShield(2600);
+        }
+      }, true);
+
+      // Tab switch / app switcher blackout
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) showShield(0);
+        else hideShield();
+      });
+      window.addEventListener("blur", () => showShield(0));
+      window.addEventListener("focus", () => hideShield());
+    })();
+
   </script>
 
 </body>
